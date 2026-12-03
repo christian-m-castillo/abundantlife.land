@@ -1,0 +1,2204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Landscape Stewardship & Restoration | John Loke</title>
+
+    <style>
+
+        :root {
+            --forest: #263e32;
+            --green: #526b50;
+            --sage: #e8ede4;
+            --cream: #f5f4ef;
+            --white: #ffffff;
+            --ink: #29322d;
+            --muted: #68736b;
+            --line: #d8ded5;
+            --radius: 10px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--ink);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                         "Segoe UI", sans-serif;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        main {
+            width: min(960px, calc(100% - 32px));
+            margin: 24px auto 60px;
+        }
+
+        h1, h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(34px, 6vw, 56px);
+            margin: 24px 0 16px;
+        }
+
+        h2 {
+            font-size: clamp(26px, 4vw, 36px);
+            color: var(--forest);
+            margin: 8px 0 20px;
+        }
+
+        h3 {
+            font-size: 18px;
+            line-height: 1.4;
+            margin: 24px 0 12px;
+        }
+
+        p {
+            margin: 0 0 16px;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        figcaption {
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 8px;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            color: var(--green);
+        }
+
+        .hero {
+            background: var(--forest);
+            color: var(--white);
+            padding: clamp(28px, 6vw, 56px);
+            border-radius: var(--radius);
+        }
+
+        .hero .eyebrow {
+            color: #cbd8c7;
+        }
+
+        .hero p {
+            color: #e1e8df;
+        }
+
+        .client-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            border-top: 1px solid #ffffff30;
+            margin-top: 32px;
+            padding-top: 24px;
+        }
+
+        .client-grid p {
+            margin: 8px 0 0;
+        }
+
+        .section {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: clamp(20px, 4vw, 36px);
+            margin-top: 20px;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin: 24px 0;
+        }
+
+        .photo-grid img {
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin: 24px 0;
+        }
+
+        .metric {
+            background: var(--sage);
+            padding: 16px;
+            border-radius: 6px;
+        }
+
+        .metric strong {
+            display: block;
+            color: var(--forest);
+            font-size: 23px;
+        }
+
+        .metric span {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .note {
+            background: var(--sage);
+            border-left: 3px solid var(--green);
+            padding: 18px;
+            margin: 20px 0;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .small {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .option {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 18px;
+            margin: 10px 0;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 150ms, border-color 150ms;
+        }
+
+        .option:has(input:checked) {
+            background: var(--sage);
+            border-color: var(--green);
+        }
+
+        .option input {
+            flex-shrink: 0;
+            width: 19px;
+            height: 19px;
+            margin: 5px 0 0;
+            accent-color: var(--forest);
+        }
+
+        .option-body {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .option-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 4px 16px;
+            font-weight: 700;
+            color: var(--forest);
+        }
+
+        .option-body p {
+            margin: 8px 0 0;
+            font-size: 14px;
+        }
+
+        .price {
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .date-field {
+            margin-top: 24px;
+        }
+
+        .field-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        input[type="date"],
+        input[type="text"],
+        textarea {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            padding: 13px;
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--white);
+            color: var(--ink);
+            font: inherit;
+        }
+
+        input[type="date"] {
+            appearance: none;
+            -webkit-appearance: none;
+            min-height: 50px;
+        }
+
+        input[type="date"]::-webkit-date-and-time-value {
+            text-align: left;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        input:disabled {
+            background: #f0f1ee;
+            opacity: 0.65;
+        }
+
+        .plant-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .plant {
+            border: 1px solid var(--line);
+            padding: 18px;
+            border-radius: 8px;
+        }
+
+        .plant strong {
+            display: block;
+            color: var(--forest);
+        }
+
+        .plant p {
+            margin: 8px 0 0;
+            font-size: 14px;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .summary-row span:first-child {
+            min-width: 0;
+        }
+
+        .total-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 24px 0;
+            padding: 20px;
+            background: var(--forest);
+            color: var(--white);
+            border-radius: 8px;
+        }
+
+        .total-row strong {
+            font-size: 30px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .consent {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin: 24px 0;
+            font-size: 14px;
+        }
+
+        .consent input {
+            width: 19px;
+            height: 19px;
+            flex-shrink: 0;
+            accent-color: var(--forest);
+        }
+
+        .buttons {
+            display: grid;
+            gap: 10px;
+        }
+
+        button {
+            width: 100%;
+            border: 1px solid var(--forest);
+            border-radius: 6px;
+            padding: 14px 20px;
+            background: var(--forest);
+            color: var(--white);
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        button.secondary {
+            background: transparent;
+            color: var(--forest);
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        #status {
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            padding: 32px 12px;
+        }
+
+        @media (max-width: 600px) {
+
+            main {
+                width: calc(100% - 20px);
+                margin-top: 10px;
+            }
+
+            .client-grid,
+            .plant-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .metrics {
+                grid-template-columns: 1fr;
+            }
+
+            .option {
+                padding: 14px;
+                gap: 10px;
+            }
+
+            .photo-grid {
+                gap: 8px;
+            }
+
+        }
+
+        @media print {
+
+            body {
+                background: white;
+                font-size: 11pt;
+            }
+
+            main {
+                width: 100%;
+                margin: 0;
+            }
+
+            .hero,
+            .section {
+                border-radius: 0;
+            }
+
+            .hero,
+            .total-row,
+            .note {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .option,
+            figure,
+            .plant,
+            .summary-row {
+                break-inside: avoid;
+            }
+
+            .buttons,
+            #status {
+                display: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<main>
+
+    <!-- =====================================================
+         PROPOSAL HEADER
+    ====================================================== -->
+
+    <header class="hero">
+
+        <div class="eyebrow">
+            Abundant Life Land & Tree LLC
+        </div>
+
+        <p class="small">
+            Veteran-Owned · Arboriculture & Horticulture
+        </p>
+
+        <h1>Landscape Stewardship<br>& Restoration</h1>
+
+        <p>
+            Building healthier soil. Reducing water demand.
+            Preserving the established landscape.
+        </p>
+
+        <div class="client-grid">
+
+            <div>
+                <div class="eyebrow">Prepared for</div>
+
+                <p>
+                    John Loke<br>
+                    216 Stonebrook Way<br>
+                    Edmond, OK 73003<br>
+                    480-302-0777
+                </p>
+            </div>
+
+            <div>
+                <div class="eyebrow">Prepared on</div>
+
+                <p>
+                    December 2, 2026<br>
+                    Winter 2026 – Spring 2027
+                </p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         PROPERTY OVERVIEW
+    ====================================================== -->
+
+    <section class="section">
+
+        <div class="eyebrow">Property Stewardship</div>
+
+        <h2>A healthier, lower-input landscape</h2>
+
+        <p>
+            Our objective is to develop a more uniform lawn with
+            lower summer irrigation requirements, restore the
+            exposed soil along the rear fence, and preserve the
+            established maple through conservative tree care.
+        </p>
+
+        <p>
+            Each improvement may be selected and scheduled
+            independently, allowing the landscape to develop
+            according to your priorities and budget.
+        </p>
+
+        <div class="metrics">
+
+            <div class="metric">
+                <strong>12,262 ft²</strong>
+                <span>Total property area</span>
+            </div>
+
+            <div class="metric">
+                <strong>8,000 ft²</strong>
+                <span>Estimated lawn area</span>
+            </div>
+
+            <div class="metric">
+                <strong>400 ft²</strong>
+                <span>Estimated garden area</span>
+            </div>
+
+        </div>
+
+        <p class="small">
+            Parcel area obtained from Oklahoma County public
+            records. Treatment areas are preliminary estimates
+            subject to field verification.
+        </p>
+
+    </section>
+
+
+    <form id="proposal-form">
+
+
+        <!-- =================================================
+             01 / LAWN RESTORATION
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="eyebrow">01 / Turfgrass Management</div>
+
+            <h2>Lower-input lawn conversion</h2>
+
+            <div class="photo-grid">
+
+                <figure>
+                    <img
+                        src="../img/bermuda-fescue-mixed-lawn.jpg"
+                        alt="Existing mixed turfgrass composition"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Existing mixed turfgrass composition.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="../img/lawn-seasonal-differences.jpg"
+                        alt="Seasonal differences in the rear lawn"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Seasonal differences in turfgrass growth.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+            <p>
+                The existing lawn appears to contain both
+                cool-season fescue and warm-season bermudagrass.
+                These grasses have different seasonal growth
+                patterns and irrigation requirements.
+            </p>
+
+            <p>
+                We recommend transitioning suitable sunny areas
+                toward a predominantly bermudagrass lawn,
+                reducing dependence on summer irrigation while
+                improving turf uniformity.
+            </p>
+
+            <div class="note">
+
+                <strong>Why bermudagrass?</strong>
+
+                <ul>
+                    <li>Excellent heat and drought tolerance.</li>
+                    <li>Active growth during Oklahoma summers.</li>
+                    <li>Spreading growth habit that fills gaps.</li>
+                    <li>Lower irrigation demand when managed for survival rather than continuous peak color.</li>
+                </ul>
+
+                <p class="small">
+                    Bermudagrass naturally becomes dormant during
+                    winter and performs poorly in substantial
+                    shade. Heavily shaded areas may be better
+                    suited to garden beds or alternative ground
+                    covers.
+                </p>
+
+            </div>
+
+            <h3>Select your level of service</h3>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="turf"
+                    value="defer"
+                    checked
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Defer</span>
+                        <span class="price">$0</span>
+                    </div>
+
+                    <p>No turf conversion selected.</p>
+
+                </div>
+
+            </label>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="turf"
+                    value="selective"
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Selective establishment</span>
+                        <span class="price" data-price="selective"></span>
+                    </div>
+
+                    <p>
+                        Preserve established bermudagrass and
+                        reseed suitable thin or exposed areas.
+                        An economical, gradual approach to
+                        improving lawn uniformity.
+                    </p>
+
+                </div>
+
+            </label>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="turf"
+                    value="comprehensive"
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Comprehensive conversion</span>
+                        <span class="price" data-price="comprehensive"></span>
+                    </div>
+
+                    <p>
+                        Comprehensive preparation and reseeding
+                        of suitable lawn areas, with targeted
+                        management of competing turfgrass and
+                        improved seed-to-soil contact.
+                    </p>
+
+                    <p class="small">
+                        Final seed quantity and cultivar will be
+                        determined according to measured treatment
+                        area and recommended application rates.
+                    </p>
+
+                </div>
+
+            </label>
+
+            <div class="note">
+
+                <strong>Recommended establishment window</strong>
+
+                <p>
+                    May through June 2027, once soil temperatures
+                    are consistently favorable for germination.
+                </p>
+
+                <p class="small">
+                    New turf requires regular irrigation during
+                    establishment. Watering frequency can be
+                    reduced progressively as the root system
+                    develops.
+                </p>
+
+            </div>
+
+            <div class="date-field">
+
+                <label class="field-label" for="turf-date">
+                    Preferred reseeding date
+                </label>
+
+                <input
+                    type="date"
+                    id="turf-date"
+                    min="2027-05-15"
+                    max="2027-08-15"
+                    disabled
+                >
+
+                <p class="small">
+                    Subject to soil temperature, weather,
+                    site preparation and scheduling confirmation.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             02 / SOIL BUILDING
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="eyebrow">02 / Soil Stewardship</div>
+
+            <h2>Building healthier soil</h2>
+
+            <figure>
+
+                <img
+                    src="../img/screened-compost.webp"
+                    alt="screened compost"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Screened compost for building lawn soil
+                </figcaption>
+
+            </figure>
+
+            <p style="margin-top: 20px;">
+                Improving the soil beneath the lawn can help
+                reduce moisture stress and support healthier
+                root development over time.
+            </p>
+
+            <p>
+                We recommend a light topdressing using screened compost
+                sourced from Twisted Oak in Arcadia, or Fertile Ground in OKC.
+            </p>
+
+            <div class="metrics">
+
+                <div class="metric">
+                    <strong>8,000 ft²</strong>
+                    <span>Estimated treatment area</span>
+                </div>
+
+                <div class="metric">
+                    <strong>¼ inch</strong>
+                    <span>Target application depth</span>
+                </div>
+
+                <div class="metric">
+                    <strong>7 yd³</strong>
+                    <span>Material allowance</span>
+                </div>
+
+            </div>
+
+            <h3>Long-term benefits</h3>
+
+            <ul>
+                <li>Improved soil organic matter content.</li>
+                <li>Improved soil aggregation and structure.</li>
+                <li>Greater potential for moisture retention.</li>
+                <li>Improved conditions for root development.</li>
+                <li>Support for beneficial soil organisms.</li>
+            </ul>
+
+            <label class="option">
+
+                <input
+                    type="checkbox"
+                    id="topdress"
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Lawn topdressing</span>
+                        <span class="price" data-price="topdress"></span>
+                    </div>
+
+                    <p>
+                        Procurement, transportation and even
+                        distribution of approximately seven
+                        cubic yards of enriched soil material
+                        across suitable lawn areas.
+                    </p>
+
+                </div>
+
+            </label>
+
+            <p class="small">
+                Soil building is a cumulative process. Additional
+                light applications may be beneficial in subsequent
+                growing seasons. Existing turf crowns and tree
+                root flares will remain exposed.
+            </p>
+
+            <div class="date-field">
+
+                <label class="field-label" for="soil-date">
+                    Preferred topdressing date
+                </label>
+
+                <input
+                    type="date"
+                    id="soil-date"
+                    min="2027-04-01"
+                    disabled
+                >
+
+                <p class="small">
+                    Preferably coordinated with active turf growth
+                    or spring seedbed preparation.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             03 / GARDEN DEVELOPMENT
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="eyebrow">03 / Horticulture</div>
+
+            <h2>Woodland-edge garden development</h2>
+
+            <figure>
+
+                <img
+                    src="../img/woodland-edge-garden-before.jpg"
+                    alt="Exposed soil along the rear fence"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Proposed garden area near the former
+                    bald cypress.
+                </figcaption>
+
+            </figure>
+
+            <p style="margin-top: 20px;">
+                The exposed soil along the rear fence presents
+                an opportunity to establish a garden adapted
+                to the property's woodland-edge conditions.
+            </p>
+
+            <p>
+                Rather than immediately installing a large
+                number of ornamental plants into depleted soil,
+                we recommend beginning with soil restoration
+                and gradually developing the garden.
+            </p>
+
+            <h3>Phase I — Soil foundation</h3>
+
+            <ul>
+                <li>Define approximately 400 square feet of garden space.</li>
+                <li>Assess soil condition, drainage and light exposure.</li>
+                <li>Apply approximately three cubic yards of enriched soil.</li>
+                <li>Apply approximately four cubic yards of organic mulch.</li>
+                <li>Preserve existing roots and avoid unnecessary soil disturbance.</li>
+            </ul>
+
+            <h3>Phase II — Foundational planting</h3>
+
+            <p>
+                Establish a framework of hardy shrubs and
+                perennials that tolerate the site's conditions
+                and contribute organic material as the garden
+                matures.
+            </p>
+
+            <div class="plant-grid">
+
+                <div class="plant">
+                    <strong>Oakleaf hydrangea</strong>
+                    <em>Hydrangea quercifolia</em>
+
+                    <p>
+                        Woodland character, seasonal flowers
+                        and attractive autumn foliage.
+                        Suitable where moisture is adequate.
+                    </p>
+                </div>
+
+                <div class="plant">
+                    <strong>Coralberry</strong>
+                    <em>Symphoricarpos orbiculatus</em>
+
+                    <p>
+                        Adaptable native shrub with spreading
+                        growth and ornamental fruit.
+                    </p>
+                </div>
+
+                <div class="plant">
+                    <strong>Eastern red columbine</strong>
+                    <em>Aquilegia canadensis</em>
+
+                    <p>
+                        Native flowering perennial suited to
+                        woodland edges and partial shade.
+                    </p>
+                </div>
+
+                <div class="plant">
+                    <strong>Inland sea oats</strong>
+                    <em>Chasmanthium latifolium</em>
+
+                    <p>
+                        Native ornamental grass providing
+                        texture and seasonal interest.
+                        Placement will account for its
+                        self-seeding habit.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="small">
+                These are candidate species rather than a
+                finalized planting schedule. Selection will
+                account for available light, soil moisture,
+                mature plant size and nursery availability.
+            </p>
+
+            <h3>Phase III — Continued development</h3>
+
+            <p>
+                Introduce additional perennials, ground covers
+                and seasonal flowering plants to develop a
+                layered garden with increasing living coverage.
+            </p>
+
+            <h3>Select your level of development</h3>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="garden"
+                    value="defer"
+                    checked
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Defer</span>
+                        <span class="price">$0</span>
+                    </div>
+
+                    <p>No garden work selected.</p>
+
+                </div>
+
+            </label>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="garden"
+                    value="foundation"
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Foundation</span>
+                        <span class="price" data-price="foundation"></span>
+                    </div>
+
+                    <p>
+                        Phase I. Establish the garden footprint,
+                        improve the soil environment and protect
+                        exposed soil with organic mulch.
+                    </p>
+
+                </div>
+
+            </label>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="garden"
+                    value="establishment"
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Establishment</span>
+                        <span class="price" data-price="establishment"></span>
+                    </div>
+
+                    <p>
+                        Phases I and II. Complete soil foundation
+                        work and install approximately 12
+                        foundational shrubs and perennials.
+                    </p>
+
+                </div>
+
+            </label>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="garden"
+                    value="fullGarden"
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Comprehensive</span>
+                        <span class="price" data-price="fullGarden"></span>
+                    </div>
+
+                    <p>
+                        Phases I, II and III. Complete foundation
+                        work and install approximately 36 plants
+                        in a layered woodland-edge composition.
+                    </p>
+
+                </div>
+
+            </label>
+
+            <div class="note">
+
+                <strong>Developing the garden over time</strong>
+
+                <p>
+                    Each phase builds upon the previous one.
+                    Foundation work completed this winter can
+                    be followed by planting in spring or
+                    subsequent growing seasons.
+                </p>
+
+                <p class="small">
+                    Installed plant pricing is calculated at
+                    twice the confirmed nursery price, including
+                    procurement, transportation and professional
+                    installation. Final plant selections will be
+                    approved before procurement.
+                </p>
+
+            </div>
+
+            <div class="date-field">
+
+                <label class="field-label" for="garden-date">
+                    Preferred garden commencement date
+                </label>
+
+                <input
+                    type="date"
+                    id="garden-date"
+                    disabled
+                >
+
+                <p class="small">
+                    Soil preparation may begin during favorable
+                    winter conditions. Planting will be timed
+                    according to species and weather.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             04 / ARBORICULTURE
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="eyebrow">04 / Arboriculture</div>
+
+            <h2>Maple preservation</h2>
+
+            <figure>
+
+                <img
+                    src="../img/maple-with-basal-decay.jpg"
+                    alt="Established maple in the rear garden"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Established maple within the rear landscape with some decay at the base.
+                </figcaption>
+
+            </figure>
+
+            <div class="photo-grid">
+
+                <figure>
+
+                    <img
+                        src="../img/maple-storm-damaged-limb.jpg"
+                        alt="Historical storm damage within maple crown"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Historical branch damage within the crown.
+                    </figcaption>
+
+                </figure>
+
+                <figure>
+
+                    <img
+                        src="../img/maple-bark-damage-exposed-sapwood-with-superficial-fungus.jpg"
+                        alt="Areas of deteriorated bark and exposed tissue"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Deteriorated bark and exposed tissue.
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+            <p>
+                The established maple exhibits historical storm
+                damage and visible deterioration of woody tissue.
+                Conservative restorative pruning is recommended
+                to address the damaged branch while preserving
+                healthy crown structure.
+            </p>
+
+            <h3>Proposed scope of work</h3>
+
+            <ul>
+                <li>Inspect the previously damaged limb.</li>
+                <li>Remove compromised branch material where appropriate.</li>
+                <li>Reduce unnecessary mechanical loading.</li>
+                <li>Preserve healthy tissue and existing compartmentalization boundaries.</li>
+                <li>Collect and remove resulting pruning debris.</li>
+            </ul>
+
+            <div class="note">
+
+                <strong>Preserving natural defenses</strong>
+
+                <p>
+                    Trees respond to injury by compartmentalizing
+                    damaged tissue. Proper pruning seeks to
+                    preserve these natural defenses and avoid
+                    unnecessary additional wounds.
+                </p>
+
+                <p class="small">
+                    Pruning cannot reverse established decay or
+                    guarantee prevention of further deterioration.
+                    Additional assessment may be recommended if
+                    significant structural defects are discovered.
+                </p>
+
+            </div>
+
+            <label class="option">
+
+                <input
+                    type="checkbox"
+                    id="maple"
+                >
+
+                <div class="option-body">
+
+                    <div class="option-heading">
+                        <span>Restorative pruning</span>
+                        <span class="price" data-price="maple"></span>
+                    </div>
+
+                    <p>
+                        Two total man-hours at $70 per man-hour.
+                        Only actual time worked will be billed,
+                        up to the selected allowance.
+                    </p>
+
+                </div>
+
+            </label>
+
+            <p class="small">
+                Additional work requires approval. This service
+                is limited to the identified damaged limb and
+                does not constitute a comprehensive tree risk
+                assessment.
+            </p>
+
+            <div class="date-field">
+
+                <label class="field-label" for="maple-date">
+                    Preferred pruning date
+                </label>
+
+                <input
+                    type="date"
+                    id="maple-date"
+                    disabled
+                >
+
+                <p class="small">
+                    Winter dormancy and favorable weather preferred.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             LIVE INVESTMENT SUMMARY
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="eyebrow">Your Selections</div>
+
+            <h2>Estimated investment</h2>
+
+            <div class="summary-row">
+                <span id="turf-label">Lawn conversion · Deferred</span>
+                <strong id="turf-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span id="soil-label">Soil building · Deferred</span>
+                <strong id="soil-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span id="garden-label">Garden development · Deferred</span>
+                <strong id="garden-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span id="maple-label">Maple preservation · Deferred</span>
+                <strong id="maple-total">$0</strong>
+            </div>
+
+            <div class="total-row">
+
+                <span>Total selected estimate</span>
+
+                <strong id="grand-total" aria-live="polite">
+                    $0
+                </strong>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>Estimated horticultural deposit</span>
+
+                <strong id="deposit-total">$0</strong>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>Estimated remaining balance</span>
+
+                <strong id="balance-total">$0</strong>
+
+            </div>
+
+            <p class="small" style="margin-top: 18px;">
+                A 55% deposit is required before procurement
+                for scheduled horticultural work. Deposits may
+                be collected separately for independently
+                scheduled phases.
+            </p>
+
+            <p class="small">
+                Prices are preliminary estimates based on
+                estimated quantities and material allowances.
+                Final measurements, nursery pricing and material
+                availability will be confirmed before scheduling
+                and procurement. Any revised pricing requires
+                your approval.
+            </p>
+
+        </section>
+
+
+        <!-- =================================================
+             AUTHORIZATION
+        ================================================== -->
+
+        <section class="section">
+
+            <div class="eyebrow">Service Authorization</div>
+
+            <h2>Approve your selected services</h2>
+
+            <p>
+                Select your preferred improvements and dates,
+                then sign below to prepare your authorization.
+            </p>
+
+            <label class="field-label" for="signature">
+                Full name / Electronic signature
+            </label>
+
+            <input
+                type="text"
+                id="signature"
+                placeholder="John Loke"
+                autocomplete="name"
+                required
+            >
+
+            <label
+                class="field-label"
+                for="instructions"
+                style="margin-top: 20px;"
+            >
+                Additional instructions (optional)
+            </label>
+
+            <textarea
+                id="instructions"
+                placeholder="Scheduling preferences, garden preferences, or additional considerations..."
+            ></textarea>
+
+            <label class="consent">
+
+                <input
+                    type="checkbox"
+                    id="consent"
+                    required
+                >
+
+                <span>
+                    I approve the selected services and preliminary
+                    estimates, subject to final pricing and
+                    scheduling confirmation. Any changes to
+                    pricing or scope require my approval.
+                    Authorization is submitted when I send
+                    the email.
+                </span>
+
+            </label>
+
+            <div class="buttons">
+
+                <button type="submit">
+                    Prepare Authorization Email
+                </button>
+
+                <button
+                    type="button"
+                    class="secondary"
+                    id="copy-button"
+                >
+                    Copy Authorization
+                </button>
+
+                <button
+                    type="button"
+                    class="secondary"
+                    onclick="window.print()"
+                >
+                    Print / Save PDF
+                </button>
+
+            </div>
+
+            <p id="status" role="status"></p>
+
+            <p class="small" style="margin-top: 18px;">
+                No payment is collected through this page.
+                Scheduling and final pricing will be confirmed
+                upon receipt.
+            </p>
+
+        </section>
+
+    </form>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <strong>Abundant Life Land & Tree LLC</strong><br>
+
+        Arboriculture · Horticulture · Land Management<br>
+
+        Edmond, Oklahoma<br>
+
+        <a href="https://abundantlife.land">
+            abundantlife.land
+        </a>
+
+        &nbsp;·&nbsp;
+
+        <a href="mailto:abundant.life.land@gmail.com">
+            abundant.life.land@gmail.com
+        </a>
+
+    </footer>
+
+</main>
+
+
+<script>
+
+    "use strict";
+
+
+    // =====================================================
+    // INTERNAL ESTIMATING CONFIGURATION
+    //
+    // Replace provisional procurement allowances with
+    // confirmed supplier pricing before issuing a firm quote.
+    //
+    // All horticultural material allowances use a 2x
+    // installation multiplier.
+    // =====================================================
+
+    const CONFIG = {
+
+        recipient: "abundant.life.land@gmail.com",
+
+        client: "John Loke",
+
+        address: "216 Stonebrook Way, Edmond, OK 73003",
+
+        installationMultiplier: 2,
+
+        horticulturalDeposit: 0.55,
+
+        procurement: {
+
+            // TLC seed and preparation allowances.
+            // These are not confirmed TLC retail prices.
+
+            selectiveReseeding: 250,
+
+            comprehensiveReseeding: 750,
+
+            // Internal comprehensive seed procurement
+            // ceiling. Actual quantity must follow label
+            // application rates and measured lawn area.
+
+            seedBudgetPounds: 150,
+
+            // Twisted Oak Rich Mix allowance.
+
+            topdressYards: 7,
+
+            richMixPerYard: 60,
+
+            // Garden material allowances.
+
+            gardenSoilYards: 3,
+
+            gardenMulchYards: 4,
+
+            mulchPerYard: 42.50,
+
+            // Provisional TLC nursery stock allowances.
+
+            foundationPlantCount: 12,
+
+            foundationPlantAverage: 25,
+
+            additionalPlantCount: 24,
+
+            additionalPlantAverage: 20
+
+        },
+
+        arboriculture: {
+
+            hourlyRate: 70,
+
+            manHours: 2
+
+        }
+
+    };
+
+
+    // =====================================================
+    // DERIVED INSTALLED PRICES
+    // =====================================================
+
+    const p = CONFIG.procurement;
+
+    const multiplier = CONFIG.installationMultiplier;
+
+    const PRICES = {
+
+        selective:
+            p.selectiveReseeding * multiplier,
+
+        comprehensive:
+            p.comprehensiveReseeding * multiplier,
+
+        topdress:
+            p.topdressYards *
+            p.richMixPerYard *
+            multiplier,
+
+        foundation:
+            (
+                p.gardenSoilYards * p.richMixPerYard +
+                p.gardenMulchYards * p.mulchPerYard
+            ) * multiplier,
+
+        foundationPlants:
+            p.foundationPlantCount *
+            p.foundationPlantAverage *
+            multiplier,
+
+        additionalPlants:
+            p.additionalPlantCount *
+            p.additionalPlantAverage *
+            multiplier,
+
+        maple:
+            CONFIG.arboriculture.hourlyRate *
+            CONFIG.arboriculture.manHours
+
+    };
+
+    PRICES.establishment =
+        PRICES.foundation +
+        PRICES.foundationPlants;
+
+    PRICES.fullGarden =
+        PRICES.establishment +
+        PRICES.additionalPlants;
+
+
+    // =====================================================
+    // SERVICE DEFINITIONS
+    // =====================================================
+
+    const TURF_OPTIONS = {
+
+        defer: {
+            label: "Deferred",
+            price: 0
+        },
+
+        selective: {
+            label: "Selective establishment",
+            price: PRICES.selective
+        },
+
+        comprehensive: {
+            label: "Comprehensive conversion",
+            price: PRICES.comprehensive
+        }
+
+    };
+
+    const GARDEN_OPTIONS = {
+
+        defer: {
+            label: "Deferred",
+            price: 0
+        },
+
+        foundation: {
+            label: "Foundation",
+            price: PRICES.foundation
+        },
+
+        establishment: {
+            label: "Establishment",
+            price: PRICES.establishment
+        },
+
+        fullGarden: {
+            label: "Comprehensive",
+            price: PRICES.fullGarden
+        }
+
+    };
+
+
+    // =====================================================
+    // GENERAL UTILITIES
+    // =====================================================
+
+    const $ = id => document.getElementById(id);
+
+    const form = $("proposal-form");
+
+    const currency = amount =>
+
+        new Intl.NumberFormat("en-US", {
+
+            style: "currency",
+
+            currency: "USD",
+
+            maximumFractionDigits: 2,
+
+            minimumFractionDigits: 0
+
+        }).format(amount);
+
+
+    function selectedRadio(name) {
+
+        return document.querySelector(
+            `input[name="${name}"]:checked`
+        ).value;
+
+    }
+
+
+    function localToday() {
+
+        const now = new Date();
+
+        const year = now.getFullYear();
+
+        const month = String(
+            now.getMonth() + 1
+        ).padStart(2, "0");
+
+        const day = String(
+            now.getDate()
+        ).padStart(2, "0");
+
+        return `${year}-${month}-${day}`;
+
+    }
+
+
+    function formatDate(value) {
+
+        if (!value) return "Not selected";
+
+        return new Date(
+            value + "T12:00:00"
+        ).toLocaleDateString("en-US", {
+
+            month: "long",
+
+            day: "numeric",
+
+            year: "numeric"
+
+        });
+
+    }
+
+
+    function configureDate(id, active) {
+
+        const input = $(id);
+
+        input.disabled = !active;
+
+        input.required = active;
+
+    }
+
+
+    // =====================================================
+    // INITIALIZE PRICES AND DATE LIMITS
+    // =====================================================
+
+    document.querySelectorAll("[data-price]").forEach(element => {
+
+        const key = element.dataset.price;
+
+        element.textContent = currency(PRICES[key]);
+
+    });
+
+
+    document.querySelectorAll('input[type="date"]').forEach(input => {
+
+        const today = localToday();
+
+        if (!input.min || input.min < today) {
+
+            input.min = today;
+
+        }
+
+    });
+
+
+    // =====================================================
+    // READ CURRENT CUSTOMER SELECTIONS
+    // =====================================================
+
+    function getSelections() {
+
+        const turf = TURF_OPTIONS[
+            selectedRadio("turf")
+        ];
+
+        const garden = GARDEN_OPTIONS[
+            selectedRadio("garden")
+        ];
+
+        const soilSelected = $("topdress").checked;
+
+        const mapleSelected = $("maple").checked;
+
+        const soilPrice =
+            soilSelected ? PRICES.topdress : 0;
+
+        const maplePrice =
+            mapleSelected ? PRICES.maple : 0;
+
+        const horticulturalTotal =
+
+            turf.price +
+            soilPrice +
+            garden.price;
+
+        const total =
+            horticulturalTotal + maplePrice;
+
+        const deposit =
+
+            Math.round(
+                horticulturalTotal *
+                CONFIG.horticulturalDeposit *
+                100
+            ) / 100;
+
+        return {
+
+            turf,
+
+            garden,
+
+            soilSelected,
+
+            mapleSelected,
+
+            soilPrice,
+
+            maplePrice,
+
+            horticulturalTotal,
+
+            total,
+
+            deposit,
+
+            balance: total - deposit
+
+        };
+
+    }
+
+
+    // =====================================================
+    // UPDATE LIVE SUMMARY
+    // =====================================================
+
+    function updateSummary() {
+
+        const s = getSelections();
+
+        $("turf-label").textContent =
+            `Lawn conversion · ${s.turf.label}`;
+
+        $("turf-total").textContent =
+            currency(s.turf.price);
+
+        $("soil-label").textContent =
+            s.soilSelected
+                ? "Soil building · Topdressing"
+                : "Soil building · Deferred";
+
+        $("soil-total").textContent =
+            currency(s.soilPrice);
+
+        $("garden-label").textContent =
+            `Garden development · ${s.garden.label}`;
+
+        $("garden-total").textContent =
+            currency(s.garden.price);
+
+        $("maple-label").textContent =
+            s.mapleSelected
+                ? "Maple preservation · Restorative pruning"
+                : "Maple preservation · Deferred";
+
+        $("maple-total").textContent =
+            currency(s.maplePrice);
+
+        $("grand-total").textContent =
+            currency(s.total);
+
+        $("deposit-total").textContent =
+            currency(s.deposit);
+
+        $("balance-total").textContent =
+            currency(s.balance);
+
+
+        configureDate(
+            "turf-date",
+            s.turf.price > 0
+        );
+
+        configureDate(
+            "soil-date",
+            s.soilSelected
+        );
+
+        configureDate(
+            "garden-date",
+            s.garden.price > 0
+        );
+
+        configureDate(
+            "maple-date",
+            s.mapleSelected
+        );
+
+    }
+
+
+    form.addEventListener("change", updateSummary);
+
+    updateSummary();
+
+
+    // =====================================================
+    // VALIDATE AUTHORIZATION
+    // =====================================================
+
+    function validateAuthorization() {
+
+        const s = getSelections();
+
+        if (s.total === 0) {
+
+            $("status").textContent =
+                "Please select at least one service.";
+
+            return false;
+
+        }
+
+        if (!$("signature").value.trim()) {
+
+            $("signature").setCustomValidity(
+                "Please enter your full name."
+            );
+
+        } else {
+
+            $("signature").setCustomValidity("");
+
+        }
+
+        if (!form.reportValidity()) {
+
+            return false;
+
+        }
+
+        $("status").textContent = "";
+
+        return true;
+
+    }
+
+
+    $("signature").addEventListener("input", () => {
+
+        $("signature").setCustomValidity("");
+
+    });
+
+
+    // =====================================================
+    // COMPOSE AUTHORIZATION
+    // =====================================================
+
+    function buildAuthorization() {
+
+        const s = getSelections();
+
+        const lines = [
+
+            "LANDSCAPE STEWARDSHIP & RESTORATION",
+
+            "Abundant Life Land & Tree LLC",
+
+            "",
+
+            `Client: ${CONFIG.client}`,
+
+            `Property: ${CONFIG.address}`,
+
+            "",
+
+            "SELECTED SERVICES",
+
+            ""
+
+        ];
+
+
+        if (s.turf.price > 0) {
+
+            lines.push(
+
+                `Lawn conversion: ${s.turf.label}`,
+
+                `Estimated price: ${currency(s.turf.price)}`,
+
+                `Preferred date: ${formatDate($("turf-date").value)}`,
+
+                ""
+
+            );
+
+        }
+
+
+        if (s.soilSelected) {
+
+            lines.push(
+
+                "Soil building: Lawn topdressing",
+
+                "Material allowance: 7 cubic yards",
+
+                `Estimated price: ${currency(s.soilPrice)}`,
+
+                `Preferred date: ${formatDate($("soil-date").value)}`,
+
+                ""
+
+            );
+
+        }
+
+
+        if (s.garden.price > 0) {
+
+            lines.push(
+
+                `Garden development: ${s.garden.label}`,
+
+                `Estimated price: ${currency(s.garden.price)}`,
+
+                `Preferred commencement: ${formatDate($("garden-date").value)}`,
+
+                ""
+
+            );
+
+        }
+
+
+        if (s.mapleSelected) {
+
+            lines.push(
+
+                "Maple preservation: Restorative pruning",
+
+                "Allowance: 2 total man-hours at $70/man-hour",
+
+                `Estimated price: ${currency(s.maplePrice)}`,
+
+                `Preferred date: ${formatDate($("maple-date").value)}`,
+
+                ""
+
+            );
+
+        }
+
+
+        lines.push(
+
+            "ESTIMATED INVESTMENT",
+
+            "",
+
+            `Total selected estimate: ${currency(s.total)}`,
+
+            `Estimated horticultural deposit: ${currency(s.deposit)}`,
+
+            `Estimated remaining balance: ${currency(s.balance)}`,
+
+            "",
+
+            "ADDITIONAL INSTRUCTIONS",
+
+            $("instructions").value.trim() || "None provided.",
+
+            "",
+
+            "AUTHORIZATION",
+
+            "",
+
+            "I approve the selected services and preliminary estimates, subject to final pricing and scheduling confirmation.",
+
+            "Any changes to pricing or scope require my approval.",
+
+            "",
+
+            `Electronic signature: ${$("signature").value.trim()}`,
+
+            `Date: ${formatDate(localToday())}`
+
+        );
+
+
+        return lines.join("\n");
+
+    }
+
+
+    // =====================================================
+    // EMAIL AUTHORIZATION
+    // =====================================================
+
+    form.addEventListener("submit", event => {
+
+        event.preventDefault();
+
+        if (!validateAuthorization()) return;
+
+        const subject = encodeURIComponent(
+            "John Loke | Landscape Service Authorization"
+        );
+
+        const body = encodeURIComponent(
+            buildAuthorization()
+        );
+
+        window.location.href =
+
+            `mailto:${CONFIG.recipient}` +
+            `?subject=${subject}&body=${body}`;
+
+        $("status").textContent =
+
+            "Your authorization email is prepared. " +
+            "Please send it from your email application.";
+
+    });
+
+
+    // =====================================================
+    // COPY AUTHORIZATION
+    // =====================================================
+
+    $("copy-button").addEventListener("click", async () => {
+
+        if (!validateAuthorization()) return;
+
+        const authorization = buildAuthorization();
+
+        try {
+
+            await navigator.clipboard.writeText(
+                authorization
+            );
+
+            $("status").textContent =
+                "Authorization copied successfully.";
+
+        } catch (error) {
+
+            const temporary = document.createElement(
+                "textarea"
+            );
+
+            temporary.value = authorization;
+
+            temporary.style.position = "fixed";
+
+            temporary.style.opacity = "0";
+
+            document.body.appendChild(temporary);
+
+            temporary.select();
+
+            let copied = false;
+
+            try {
+
+                copied = document.execCommand("copy");
+
+            } catch (fallbackError) {
+
+                copied = false;
+
+            }
+
+            temporary.remove();
+
+            $("status").textContent = copied
+
+                ? "Authorization copied successfully."
+
+                : "Copy unavailable. Please use the email option.";
+
+        }
+
+    });
+
+</script>
+
+</body>
+
+</html>

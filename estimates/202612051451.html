@@ -1,0 +1,3782 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta
+        property="og:image"
+        content="https://abundantlife.land/img/fescue-beremuda.jpg"
+    >
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Description of the preview image">
+
+
+
+
+    <title>Landscape Stewardship & Restoration | John Loke</title>
+
+    <style>
+        /* =========================================
+           DESIGN SYSTEM
+        ========================================= */
+
+        :root {
+            --forest: #263e32;
+            --green: #526b50;
+            --sage: #e8ede4;
+            --cream: #f5f4ef;
+            --white: #ffffff;
+            --ink: #29322d;
+            --muted: #68736b;
+            --line: #d8ded5;
+            --radius: 10px;
+        }
+
+        * { box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--ink);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                         "Segoe UI", sans-serif;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        main {
+            width: min(960px, calc(100% - 32px));
+            margin: 24px auto 60px;
+        }
+
+        h1, h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(34px, 6vw, 56px);
+            margin: 24px 0 16px;
+        }
+
+        h2 {
+            font-size: clamp(26px, 4vw, 36px);
+            color: var(--forest);
+            margin: 8px 0 20px;
+        }
+
+        h3 {
+            font-size: 18px;
+            line-height: 1.4;
+            margin: 24px 0 12px;
+        }
+
+        p { margin: 0 0 16px; }
+        ul { padding-left: 22px; }
+        li { margin-bottom: 5px; }
+        a { color: inherit; }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        figure { margin: 0; min-width: 0; }
+
+        figcaption {
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 8px;
+            line-height: 1.5;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            color: var(--green);
+        }
+
+        .small {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        /* =========================================
+           HEADER
+        ========================================= */
+
+        .hero {
+            background: var(--forest);
+            color: var(--white);
+            padding: clamp(28px, 6vw, 56px);
+            border-radius: var(--radius);
+        }
+
+        .hero .eyebrow { color: #cbd8c7; }
+        .hero p { color: #e1e8df; }
+
+        .client-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            border-top: 1px solid #ffffff30;
+            margin-top: 32px;
+            padding-top: 24px;
+        }
+
+        .client-grid p { margin: 8px 0 0; }
+
+        /* =========================================
+           CONTENT SECTIONS
+        ========================================= */
+
+        .section {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            padding: clamp(20px, 4vw, 36px);
+            margin-top: 20px;
+            scroll-margin-top: 20px;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin: 24px 0;
+        }
+
+        .photo-grid img {
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        .featured-photos img {
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+        }
+
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin: 24px 0;
+        }
+
+        .metric {
+            background: var(--sage);
+            padding: 16px;
+            border-radius: 6px;
+        }
+
+        .metric strong {
+            display: block;
+            color: var(--forest);
+            font-size: 23px;
+        }
+
+        .metric span {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .note {
+            background: var(--sage);
+            border-left: 3px solid var(--green);
+            padding: 18px;
+            margin: 20px 0;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .note strong {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .note p:last-child { margin-bottom: 0; }
+
+        .season {
+            display: inline-block;
+            background: var(--sage);
+            color: var(--forest);
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        /* =========================================
+           SEASONAL ROADMAP
+        ========================================= */
+
+        .roadmap { margin: 24px 0 8px; }
+
+        .roadmap-item {
+            display: grid;
+            grid-template-columns: 18px minmax(0, 1fr);
+            gap: 14px;
+            position: relative;
+            padding-bottom: 24px;
+        }
+
+        .roadmap-item:not(:last-child)::before {
+            content: "";
+            position: absolute;
+            width: 1px;
+            background: var(--line);
+            left: 7px;
+            top: 14px;
+            bottom: 0;
+        }
+
+        .roadmap-dot {
+            position: relative;
+            width: 15px;
+            height: 15px;
+            border: 3px solid var(--green);
+            border-radius: 50%;
+            background: var(--white);
+            margin-top: 6px;
+        }
+
+        .roadmap-item:first-child .roadmap-dot {
+            background: var(--green);
+        }
+
+        .roadmap-item strong {
+            display: block;
+            color: var(--forest);
+        }
+
+        .roadmap-item p {
+            margin: 5px 0 0;
+            font-size: 14px;
+        }
+
+        .roadmap-item a {
+            text-decoration-color: var(--line);
+            text-underline-offset: 4px;
+        }
+
+        /* =========================================
+           SERVICE SELECTIONS
+        ========================================= */
+
+        .option {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 18px;
+            margin: 10px 0;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 150ms, border-color 150ms;
+        }
+
+        .option:has(input:checked),
+        .material-option.active {
+            background: var(--sage);
+            border-color: var(--green);
+        }
+
+        .option input {
+            flex-shrink: 0;
+            width: 19px;
+            height: 19px;
+            margin: 5px 0 0;
+            accent-color: var(--forest);
+        }
+
+        .option-body {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .option-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 4px 16px;
+            font-weight: 700;
+            color: var(--forest);
+        }
+
+        .option-body p {
+            margin: 8px 0 0;
+            font-size: 14px;
+        }
+
+        .price {
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .material-option {
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 14px 0;
+            transition: background 150ms, border-color 150ms;
+        }
+
+        .material-option p {
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .material-option select {
+            max-width: 100%;
+        }
+
+        .date-field { margin-top: 20px; }
+        .date-field p { margin-top: 8px; }
+
+        .field-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        input[type="date"],
+        input[type="text"],
+        input[type="number"],
+        textarea,
+        select {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            padding: 13px;
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            background: var(--white);
+            color: var(--ink);
+            font: inherit;
+        }
+
+        input[type="date"] {
+            appearance: none;
+            -webkit-appearance: none;
+            min-height: 50px;
+        }
+
+        input[type="date"]::-webkit-date-and-time-value {
+            text-align: left;
+        }
+
+        input:disabled,
+        select:disabled,
+        textarea:disabled {
+            background: #f0f1ee;
+            opacity: 0.65;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .quantity-field { margin: 20px 0; }
+        .quantity-field input { max-width: 160px; }
+
+        .subsection {
+            border-top: 1px solid var(--line);
+            margin-top: 28px;
+            padding-top: 24px;
+        }
+
+        .plant-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .plant {
+            border: 1px solid var(--line);
+            padding: 18px;
+            border-radius: 8px;
+        }
+
+        .plant strong {
+            display: block;
+            color: var(--forest);
+        }
+
+        .plant p {
+            margin: 8px 0 0;
+            font-size: 14px;
+        }
+
+        /* =========================================
+           INVESTMENT SUMMARY
+        ========================================= */
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .summary-row span:first-child { min-width: 0; }
+
+        .summary-row strong {
+            flex-shrink: 0;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .total-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 24px 0;
+            padding: 20px;
+            background: var(--forest);
+            color: var(--white);
+            border-radius: 8px;
+        }
+
+        .total-row strong {
+            font-size: 30px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .maintenance-total {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            background: var(--sage);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+
+        .maintenance-total strong {
+            color: var(--forest);
+            font-size: 24px;
+        }
+
+        .consent {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin: 24px 0;
+            font-size: 14px;
+        }
+
+        .consent input {
+            width: 19px;
+            height: 19px;
+            flex-shrink: 0;
+            accent-color: var(--forest);
+        }
+
+        .buttons {
+            display: grid;
+            gap: 10px;
+        }
+
+        button, .button-link {
+            display: block;
+            width: 100%;
+            border: 1px solid var(--forest);
+            border-radius: 6px;
+            padding: 14px 20px;
+            background: var(--forest);
+            color: var(--white);
+            font: inherit;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        button.secondary {
+            background: transparent;
+            color: var(--forest);
+        }
+
+        button:hover, .button-link:hover {
+            opacity: 0.85;
+        }
+
+        #status {
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            padding: 32px 12px;
+        }
+
+        /* =========================================
+           MOBILE
+        ========================================= */
+
+        @media (max-width: 600px) {
+            main {
+                width: calc(100% - 20px);
+                margin-top: 10px;
+            }
+
+            .client-grid,
+            .plant-grid,
+            .metrics {
+                grid-template-columns: 1fr;
+            }
+
+            .option {
+                padding: 14px;
+                gap: 10px;
+            }
+
+            .photo-grid { gap: 8px; }
+
+            .summary-row {
+                gap: 10px;
+                font-size: 14px;
+            }
+
+            .total-row strong { font-size: 26px; }
+        }
+
+        /* =========================================
+           PRINT
+        ========================================= */
+
+        @media print {
+            body {
+                background: white;
+                font-size: 11pt;
+            }
+
+            main {
+                width: 100%;
+                margin: 0;
+            }
+
+            .hero, .section { border-radius: 0; }
+
+            .hero,
+            .total-row,
+            .maintenance-total,
+            .note,
+            .season {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .option,
+            .material-option,
+            figure,
+            .plant,
+            .summary-row {
+                break-inside: avoid;
+            }
+
+            .buttons,
+            .button-link,
+            #status {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <!-- =========================================
+         PROPOSAL HEADER
+    ========================================== -->
+
+    <header class="hero">
+
+        <div class="eyebrow">
+            Abundant Life Land & Tree LLC
+        </div>
+
+        <p class="small">
+            Veteran-Owned · Arboriculture & Horticulture
+        </p>
+
+        <h1>Landscape Stewardship<br>& Restoration</h1>
+
+        <p>
+            Building healthier soil. Reducing water demand.
+            Preserving the established landscape.
+        </p>
+
+        <div class="client-grid">
+            <div>
+                <div class="eyebrow">Prepared for</div>
+                <p>
+                    John Loke<br>
+                    216 Stonebrook Way<br>
+                    Edmond, OK 73003<br>
+                    480-302-0777
+                </p>
+            </div>
+
+            <div>
+                <div class="eyebrow">Prepared on</div>
+                <p>
+                    December 5, 2026<br>
+                    Winter 2026 – Autumn 2027
+                </p>
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         PROPERTY OVERVIEW
+    ========================================== -->
+
+    <section class="section">
+
+        <div class="eyebrow">Property Stewardship</div>
+
+        <h2>A healthier landscape, one season at a time</h2>
+
+        <div class="photo-grid featured-photos">
+
+            <figure>
+                <img
+                    src="../img/fescue-beremuda.jpg"
+                    alt="Mixed turfgrass lawn"
+                    fetchpriority="high"
+                >
+                <figcaption>
+                    Converting the mixed turfgrass lawn for lower water consumption.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img
+                    src="../img/woodland-edge-garden-before.jpg"
+                    alt="Proposed garden along the rear fence"
+                >
+                <figcaption>
+                    Restoring exposed soil and gradually developing
+                    a woodland-edge garden.
+                </figcaption>
+            </figure>
+
+        </div>
+
+        <p>
+            Our objective is to preserve the established landscape,
+            restore the garden soil and develop a more uniform lawn
+            with lower long-term irrigation requirements.
+        </p>
+
+        <p>
+            Rather than undertaking every improvement at once,
+            we recommend a phased approach that respects the
+            natural growing seasons, your preferences and your budget.
+        </p>
+
+        <div class="metrics">
+            <div class="metric">
+                <strong>12,262 ft²</strong>
+                <span>Reported property area</span>
+            </div>
+
+            <div class="metric">
+                <strong>8,000 ft²</strong>
+                <span>Estimated lawn area</span>
+            </div>
+
+            <div class="metric">
+                <strong>400 ft²</strong>
+                <span>Estimated garden area</span>
+            </div>
+        </div>
+
+        <p class="small">
+            Property and treatment areas are preliminary planning
+            estimates, subject to verification before installation.
+        </p>
+
+    </section>
+
+
+    <!-- =========================================
+         SEASONAL ROADMAP
+    ========================================== -->
+
+    <section class="section">
+
+        <div class="eyebrow">Recommended Sequence</div>
+
+        <h2>A seasonal improvement plan</h2>
+
+        <p>
+            Each improvement can be approved independently.
+            There is no obligation to undertake the entire plan.
+        </p>
+
+        <div class="roadmap">
+
+            <div class="roadmap-item">
+                <div class="roadmap-dot"></div>
+                <div>
+                    <strong>Winter 2026–27</strong>
+                    <p>
+                        <a href="#maple-phase">Maple preservation</a>
+                        and
+                        <a href="#garden-soil-phase">
+                            garden soil restoration.
+                        </a>
+                        Address existing concerns and establish
+                        the foundation for future improvements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="roadmap-item">
+                <div class="roadmap-dot"></div>
+                <div>
+                    <strong>Early spring 2027</strong>
+                    <p>
+                        <a href="#planting-phase">Foundational planting.</a>
+                        Introduce hardy shrubs and perennials
+                        as favorable planting conditions arrive.
+                    </p>
+                </div>
+            </div>
+
+            <div class="roadmap-item">
+                <div class="roadmap-dot"></div>
+                <div>
+                    <strong>Late spring – summer 2027</strong>
+                    <p>
+                        <a href="#lawn-phase">
+                            Lawn soil improvement, optional spot leveling and conversion.
+                        </a>
+                        Establish warm-season turfgrass when soil
+                        temperatures support germination.
+                    </p>
+                </div>
+            </div>
+
+            <div class="roadmap-item">
+                <div class="roadmap-dot"></div>
+                <div>
+                    <strong>Throughout the growing season</strong>
+                    <p>
+                        <a href="#maintenance-phase">
+                            Lawn maintenance and monitoring.
+                        </a>
+                        Preserve appearance and observe the
+                        landscape's response to improvements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="roadmap-item">
+                <div class="roadmap-dot"></div>
+                <div>
+                    <strong>Autumn 2027 and beyond</strong>
+                    <p>
+                        <a href="#expansion-phase">
+                            Continued garden development.
+                        </a>
+                        Gradually introduce additional plants
+                        as the landscape matures.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="note">
+
+            <strong>Recommended starting point</strong>
+
+            <p>
+                Maple preservation and garden soil restoration
+                can begin during favorable winter conditions,
+                without waiting for the spring growing season.
+            </p>
+
+            <p>
+                We recommend beginning with one truckload of
+                Rich Mix soil amendment and one truckload of
+                arborist's wood chips, together with the
+                proposed maple pruning.
+            </p>
+
+            <p class="small">
+                Individual treatments may be selected separately,
+                or material quantities increased for greater coverage.
+            </p>
+
+            <a class="button-link" href="#maple-phase">
+                Explore winter improvements
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <form id="proposal-form">
+
+        <!-- =====================================
+             PHASE I / MAPLE PRESERVATION
+        ====================================== -->
+
+        <section class="section" id="maple-phase">
+
+            <div class="eyebrow">Phase I · Arboriculture</div>
+
+            <h2>Maple preservation</h2>
+
+            <span class="season">Available this winter</span>
+
+            <div class="photo-grid">
+
+                <figure>
+                    <img
+                        src="../img/maple-storm-damaged-limb.jpg"
+                        alt="Historical storm damage within the maple crown"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Historical branch damage within the crown.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="../img/maple-bark-damage-exposed-sapwood-with-superficial-fungus.jpg"
+                        alt="Deteriorated bark and exposed woody tissue"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Areas of deteriorated bark and exposed tissue.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+            <p>
+                The established maple exhibits historical storm
+                damage and deterioration of exposed woody tissue.
+                Conservative restorative pruning is recommended
+                to address the damaged limb while preserving
+                healthy crown structure.
+            </p>
+
+            <h3>Proposed work</h3>
+
+            <ul>
+                <li>Inspect the previously damaged limb.</li>
+                <li>Remove compromised branch material where appropriate.</li>
+                <li>Reduce unnecessary mechanical loading.</li>
+                <li>Preserve healthy tissue and natural defense boundaries.</li>
+                <li>Collect and remove resulting pruning debris.</li>
+            </ul>
+
+            <div class="note">
+
+                <strong>Preserving natural defenses</strong>
+
+                <p>
+                    Trees respond to injury by compartmentalizing
+                    damaged tissue. Proper pruning seeks to preserve
+                    these defenses and avoid unnecessary wounds.
+                </p>
+
+                <p class="small">
+                    Pruning cannot reverse established decay or
+                    guarantee prevention of further deterioration.
+                    Additional assessment may be recommended if
+                    significant structural defects are discovered.
+                </p>
+
+            </div>
+
+            <label class="option">
+
+                <input type="checkbox" id="maple">
+
+                <div class="option-body">
+                    <div class="option-heading">
+                        <span>Restorative pruning</span>
+                        <span class="price" data-price="maple"></span>
+                    </div>
+
+                    <p>
+                        Two total man-hours at $70 per man-hour.
+                        Only actual time worked will be billed,
+                        up to the selected allowance.
+                    </p>
+                </div>
+
+            </label>
+
+            <div class="date-field">
+
+                <label class="field-label" for="maple-date">
+                    Preferred pruning date
+                </label>
+
+                <input type="date" id="maple-date" disabled>
+
+                <p class="small">
+                    Winter dormancy and favorable weather preferred.
+                </p>
+
+            </div>
+
+            <p class="small">
+                This service is limited to the identified limb
+                and does not constitute a comprehensive tree risk
+                assessment. Additional work requires approval.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             PHASE II / GARDEN SOIL RESTORATION
+        ====================================== -->
+
+        <section class="section" id="garden-soil-phase">
+
+            <div class="eyebrow">Phase II · Soil Stewardship</div>
+
+            <h2>Garden soil restoration</h2>
+
+            <span class="season">Available this winter</span>
+
+            <div class="photo-grid">
+
+                <figure>
+                    <img
+                        src="../img/woodland-edge-garden-before.jpg"
+                        alt="Existing exposed soil along the rear fence"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Proposed garden area near the former bald cypress.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="../img/arborists-wood-chips-in-truck.jpg"
+                        alt="Arborist's wood chips for organic mulching"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Arborist-derived organic material used to
+                        protect soil and support biological activity.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+            <p>
+                The exposed soil along the rear fence presents an
+                opportunity to establish a garden adapted to the
+                property's woodland-edge conditions.
+            </p>
+
+            <p>
+                Restoring the soil before planting allows us to
+                improve the growing environment and protect it
+                throughout the remainder of winter.
+            </p>
+
+            <h3>Proposed work</h3>
+
+            <ul>
+                <li>Define approximately 400 square feet of garden space.</li>
+                <li>Evaluate soil condition, drainage and light exposure.</li>
+                <li>Apply selected organic soil amendments.</li>
+                <li>Protect exposed soil with organic mulch, if selected.</li>
+                <li>Preserve existing roots and avoid unnecessary disturbance.</li>
+            </ul>
+
+            <div class="note">
+
+                <strong>A useful improvement on its own</strong>
+
+                <p>
+                    Even before planting, a defined and mulched
+                    garden bed can improve appearance, reduce
+                    exposed soil and help conserve moisture.
+                    Planting can follow whenever you are ready.
+                </p>
+
+            </div>
+
+            <h3>Customize your soil restoration</h3>
+
+            <p>
+                The following treatments serve complementary purposes.
+                Either may be selected independently, or combined
+                for a more comprehensive restoration.
+            </p>
+
+
+            <!-- RICH MIX -->
+
+            <div class="material-option" id="rich-mix-option">
+
+                <div class="option-heading">
+                    <span>Rich Mix soil amendment</span>
+                    <span class="price">$300 / truckload installed</span>
+                </div>
+
+                <p>
+                    An organic-rich soil amendment sourced from
+                    Twisted Oak in Arcadia, intended to improve
+                    the growing environment and support future
+                    garden establishment.
+                </p>
+
+                <p>
+                    Material will be distributed across selected
+                    garden areas, with particular attention to
+                    exposed and depleted soil.
+                </p>
+
+                <label class="field-label" for="rich-mix-loads">
+                    Select material quantity
+                </label>
+
+                <select id="rich-mix-loads">
+                    <option value="0">Not selected — $0</option>
+                    <option value="1">1 truckload · ~1.35 in — $300</option>
+                    <option value="2">2 truckloads · ~2.70 in — $600</option>
+                    <option value="3">3 truckloads · ~4.05 in — $900</option>
+                </select>
+
+                <div class="summary-row">
+                    <span>Estimated average coverage depth</span>
+                    <strong id="rich-mix-depth">—</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Rich Mix installation</span>
+                    <strong id="rich-mix-preview">$0</strong>
+                </div>
+
+            </div>
+
+
+            <!-- ARBORIST'S WOOD CHIPS -->
+
+            <div class="material-option" id="wood-chips-option">
+
+                <div class="option-heading">
+                    <span>Arborist's wood chips</span>
+                    <span class="price">$300 / truckload installed</span>
+                </div>
+
+                <p>
+                    Natural arborist-derived wood chips provide
+                    a protective surface layer that moderates
+                    soil temperature, reduces moisture loss and
+                    contributes organic matter as decomposition
+                    progresses.
+                </p>
+
+                <p>
+                    Chips will be applied as surface mulch rather
+                    than incorporated into the soil, with appropriate
+                    clearance around existing trunks and root flares.
+                </p>
+
+                <label class="field-label" for="wood-chip-loads">
+                    Select material quantity
+                </label>
+
+                <select id="wood-chip-loads">
+                    <option value="0">Not selected — $0</option>
+                    <option value="1">1 truckload · ~1.35 in — $300</option>
+                    <option value="2">2 truckloads · ~2.70 in — $600</option>
+                    <option value="3">3 truckloads · ~4.05 in — $900</option>
+                </select>
+
+                <div class="summary-row">
+                    <span>Estimated average coverage depth</span>
+                    <strong id="wood-chip-depth">—</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Wood chip installation</span>
+                    <strong id="wood-chip-preview">$0</strong>
+                </div>
+
+            </div>
+
+
+            <!-- MATERIAL COVERAGE -->
+
+            <div class="note">
+
+                <strong>Understanding material coverage</strong>
+
+                <p>
+                    Across the estimated 400-square-foot garden,
+                    one nominal truckload (approximately 1⅔ cubic yards) provides
+                    about 1.35 inches of average coverage. Two loads provide
+                    about 2.70 inches and three loads about 4.05 inches.
+                    Actual quantities depend on material moisture, density and
+                    safe vehicle payload. Final application depths will respect
+                    existing roots and grade; deeper soil applications are not
+                    appropriate over established tree roots.
+                </p>
+
+                <p>
+                    Material may be concentrated in priority areas
+                    where greater application depth is beneficial.
+                    Additional mulch can be introduced gradually
+                    as the garden develops.
+                </p>
+
+                <p class="small">
+                    Installed pricing includes material procurement,
+                    transportation, unloading, movement through
+                    the deep backyard access and distribution
+                    within the designated garden area.
+                </p>
+
+            </div>
+
+            <div class="metrics">
+
+                <div class="metric">
+                    <strong id="garden-load-total">0 loads</strong>
+                    <span>Combined selected truckloads</span>
+                </div>
+
+                <div class="metric">
+                    <strong id="garden-depth-total">0 in</strong>
+                    <span>Combined nominal application depth</span>
+                </div>
+
+                <div class="metric">
+                    <strong id="garden-preview">$0</strong>
+                    <span>Selected installation estimate</span>
+                </div>
+
+            </div>
+
+            <div class="date-field">
+
+                <label class="field-label" for="garden-soil-date">
+                    Preferred soil restoration date
+                </label>
+
+                <input type="date" id="garden-soil-date" disabled>
+
+                <p class="small">
+                    Work may begin during favorable winter
+                    conditions, provided the soil is workable.
+                    Both selected materials may be installed
+                    during the same visit.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PHASE III / FOUNDATIONAL PLANTING
+        ====================================== -->
+
+        <section class="section" id="planting-phase">
+
+            <div class="eyebrow">Phase III · Horticulture</div>
+
+            <h2>Foundational garden planting</h2>
+
+            <span class="season">Early spring 2027</span>
+
+            <!--
+            OPTIONAL PLANTING REFERENCE IMAGES
+
+            <div class="photo-grid">
+                <figure>
+                    <img
+                        src="../img/plant-reference-1.jpg"
+                        alt="Foundational shrub planting"
+                        loading="lazy"
+                    >
+                    <figcaption>Foundational shrub planting.</figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="../img/plant-reference-2.jpg"
+                        alt="Woodland perennial planting"
+                        loading="lazy"
+                    >
+                    <figcaption>Woodland perennial planting.</figcaption>
+                </figure>
+            </div>
+            -->
+
+            <p>
+                Once the soil foundation is established,
+                we recommend introducing a framework of hardy
+                shrubs and perennials suited to the available
+                light and moisture conditions.
+            </p>
+
+            <p>
+                This initial planting will establish the garden's
+                structure while leaving room for natural growth
+                and future additions.
+            </p>
+
+            <h3>Candidate plant species</h3>
+
+            <div class="plant-grid">
+
+                <div class="plant">
+                    <strong>Oakleaf hydrangea</strong>
+                    <em>Hydrangea quercifolia</em>
+                    <p>
+                        Woodland character, seasonal flowers
+                        and attractive autumn foliage.
+                        Suitable where moisture is adequate.
+                    </p>
+                </div>
+
+                <div class="plant">
+                    <strong>Coralberry</strong>
+                    <em>Symphoricarpos orbiculatus</em>
+                    <p>
+                        Adaptable native shrub with spreading
+                        growth and ornamental fruit.
+                    </p>
+                </div>
+
+                <div class="plant">
+                    <strong>Eastern red columbine</strong>
+                    <em>Aquilegia canadensis</em>
+                    <p>
+                        Native flowering perennial suited to
+                        woodland edges and partial shade.
+                    </p>
+                </div>
+
+                <div class="plant">
+                    <strong>Inland sea oats</strong>
+                    <em>Chasmanthium latifolium</em>
+                    <p>
+                        Native ornamental grass providing
+                        texture and seasonal interest.
+                        Placement will account for its
+                        self-seeding habit.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="small">
+                These are candidate species rather than a finalized
+                planting schedule. Final selections will account
+                for light, soil moisture, mature plant size and
+                nursery availability.
+            </p>
+
+            <label class="option">
+
+                <input type="checkbox" id="planting">
+
+                <div class="option-body">
+                    <div class="option-heading">
+                        <span>Foundational planting</span>
+                        <span class="price" data-price="planting"></span>
+                    </div>
+
+                    <p>
+                        Selection, procurement, transportation
+                        and installation of approximately twelve
+                        foundational shrubs and perennials,
+                        subject to final species and stock sizes.
+                    </p>
+                </div>
+
+            </label>
+
+            <div class="date-field">
+
+                <label class="field-label" for="planting-date">
+                    Preferred planting date
+                </label>
+
+                <input
+                    type="date"
+                    id="planting-date"
+                    min="2027-02-15"
+                    disabled
+                >
+
+                <p class="small">
+                    Planting will be coordinated with soil
+                    preparation, species requirements and weather.
+                </p>
+
+            </div>
+
+            <p class="small">
+                Foundational planting assumes the garden soil
+                restoration has already been completed or is
+                scheduled before planting. Final plant selections
+                will be approved before procurement.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             PHASE IV / LAWN CONVERSION
+        ====================================== -->
+
+        <section class="section" id="lawn-phase">
+
+            <div class="eyebrow">Phase IV · Turfgrass Management</div>
+
+            <h2>Lower-input lawn conversion</h2>
+
+            <span class="season">Late spring – summer 2027</span>
+
+            <div class="photo-grid">
+
+                <figure>
+                    <img
+                        src="../img/bermuda-fescue-mixed-lawn.jpg"
+                        alt="Existing mixed turfgrass composition"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Existing mixed turfgrass composition.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="../img/lawn-seasonal-differences.jpg"
+                        alt="Seasonal differences in lawn growth"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Seasonal differences in turfgrass growth.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+            <p>
+                The existing lawn contains both
+                cool-season fescue and warm-season bermudagrass.
+                These grasses have different growth cycles
+                and irrigation requirements.
+            </p>
+
+            <p>
+                We recommend gradually transitioning suitable
+                sunny areas toward a predominantly bermudagrass
+                lawn, reducing long-term summer irrigation
+                requirements and improving turf uniformity.
+            </p>
+
+            <div class="note">
+
+                <strong>Why bermudagrass?</strong>
+
+                <ul>
+                    <li>Excellent heat and drought tolerance.</li>
+                    <li>Active growth during Oklahoma summers.</li>
+                    <li>Spreading growth habit that fills gaps.</li>
+                    <li>Potential for reduced summer irrigation.</li>
+                </ul>
+
+                <p class="small">
+                    Bermudagrass naturally becomes dormant during
+                    winter and performs poorly in substantial shade.
+                    Shaded areas may benefit from alternative
+                    ground covers or garden development.
+                </p>
+
+            </div>
+
+
+            <!-- STEP A / SCREENED COMPOST -->
+
+            <div class="subsection">
+
+                <h3>Step A — Lawn soil improvement</h3>
+
+                <figure>
+                    <img
+                        src="../img/screened-compost.webp"
+                        alt="Screened compost for lawn topdressing"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Screened compost for gradual improvement
+                        of the lawn's soil environment.
+                    </figcaption>
+                </figure>
+
+                <p style="margin-top: 20px;">
+                    A light application of screened compost can
+                    improve soil organic matter, support root
+                    development and improve moisture retention
+                    over time.
+                </p>
+
+                <p>
+                    Material will be sourced from a suitable
+                    local supplier, such as Twisted Oak in
+                    Arcadia or Fertile Ground in Oklahoma City.
+                </p>
+
+                <div class="metrics">
+
+                    <div class="metric">
+                        <strong>8,000 ft²</strong>
+                        <span>Estimated lawn area</span>
+                    </div>
+
+                    <div class="metric">
+                        <strong>¼ inch</strong>
+                        <span>Approximate target application depth</span>
+                    </div>
+
+                    <div class="metric">
+                        <strong>4 loads</strong>
+                        <span>Comprehensive material allowance</span>
+                    </div>
+
+                </div>
+
+                <div class="option-heading">
+                    <span>Screened compost topdressing</span>
+                    <span class="price">$300 / truckload installed</span>
+                </div>
+
+                <p>
+                    Procurement, transportation and professional distribution
+                    of screened compost across selected lawn areas.
+                </p>
+
+                <div class="quantity-field">
+
+                    <label class="field-label" for="compost-loads">
+                        Select truckloads by estimated coverage
+                    </label>
+
+                    <select id="compost-loads">
+                        <option value="0" selected>Not selected — $0</option>
+                        <option value="1">1 truckload · ~0.07 in — $300</option>
+                        <option value="2">2 truckloads · ~0.14 in — $600</option>
+                        <option value="3">3 truckloads · ~0.20 in — $900</option>
+                        <option value="4">4 truckloads · ~0.27 in — $1,200 (recommended)</option>
+                        <option value="5">5 truckloads · ~0.34 in — $1,500</option>
+                        <option value="6">6 truckloads · ~0.41 in — $1,800</option>
+                    </select>
+
+                    <p class="small" style="margin-top: 8px;">
+                        Select a smaller quantity to improve
+                        priority areas, or four nominal truckloads for approximately
+                        0.27 inches across the entire lawn. Each load is approximately
+                        1⅔ cubic yards, subject to safe payload capacity. Higher
+                        quantities may be distributed selectively or in multiple
+                        applications to avoid burying existing turf.
+                    </p>
+
+                </div>
+
+                <div class="summary-row">
+                    <span>Selected topdressing estimate</span>
+                    <strong id="compost-preview">$0</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Estimated average lawn coverage depth</span>
+                    <strong id="compost-depth">—</strong>
+                </div>
+
+                <div class="date-field">
+
+                    <label class="field-label" for="soil-date">
+                        Preferred topdressing date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="soil-date"
+                        min="2027-04-01"
+                        disabled
+                    >
+
+                    <p class="small">
+                        Preferably coordinated with active turf
+                        growth or seedbed preparation.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- STEP B / ELECTIVE SPOT LEVELING -->
+
+            <div class="subsection">
+                <h3>Step B — Optional spot leveling</h3>
+                <p>
+                    Correct localized depressions to improve mowing consistency
+                    and achieve a smoother, more uniform residential lawn.
+                    Washed leveling sand or a compatible screened sandy-loam
+                    blend will be selected after evaluating existing soil texture.
+                    This is not a comprehensive regrading or drainage service.
+                </p>
+                <div class="material-option" id="leveling-option">
+                    <div class="option-heading">
+                        <span>Selective surface leveling</span>
+                        <span class="price">$600 / truckload installed</span>
+                    </div>
+                    <p>
+                        Includes procurement, transportation, careful placement,
+                        spreading and surface refinement. Dense leveling material
+                        is estimated at ¾ cubic yard per truckload, subject to
+                        moisture, density and safe vehicle payload.
+                    </p>
+                    <label class="field-label" for="leveling-loads">
+                        Select truckloads by approximate coverage at ¼ inch
+                    </label>
+                    <select id="leveling-loads">
+                        <option value="0">Defer — $0</option>
+                        <option value="1">1 truckload · ~972 ft² — $600</option>
+                        <option value="2">2 truckloads · ~1,944 ft² — $1,200</option>
+                        <option value="3">3 truckloads · ~2,916 ft² — $1,800</option>
+                        <option value="4">4 truckloads · ~3,888 ft² — $2,400</option>
+                    </select>
+                    <div class="summary-row">
+                        <span>Equivalent coverage at ¼ inch</span>
+                        <strong id="leveling-coverage">—</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Selected leveling estimate</span>
+                        <strong id="leveling-preview">$0</strong>
+                    </div>
+                    <p class="small">
+                        Coverage is a reference, not a promise of uniform depth.
+                        Deeper depressions require more material per square foot.
+                        Existing turf will receive light applications to avoid
+                        burying foliage; deeper corrections may require stages.
+                    </p>
+                </div>
+                <div class="note">
+                    <strong>Optimum timing: May–June 2027</strong>
+                    <p>
+                        Where reseeding is selected, correct depressions before
+                        final seedbed preparation and coordinate with compost
+                        topdressing. Compost improves soil; leveling material
+                        corrects contours. Avoid thick, separate sand layers over
+                        clay and avoid covering newly germinated seedlings.
+                        On established turf, level only during vigorous growth,
+                        preferably May through July, with adequate moisture.
+                        Further refinement can follow in a later growing season.
+                    </p>
+                </div>
+                <div class="date-field">
+                    <label class="field-label" for="leveling-date">
+                        Preferred spot leveling date
+                    </label>
+                    <input type="date" id="leveling-date"
+                           min="2027-05-01" max="2027-07-31" disabled>
+                </div>
+            </div>
+
+            <!-- STEP C / TURFGRASS ESTABLISHMENT -->
+
+            <div class="subsection">
+
+                <h3>Step C — Warm-season turf establishment</h3>
+
+                <p>
+                    Establish bermudagrass in suitable areas
+                    through seedbed preparation, reseeding
+                    and appropriate establishment practices.
+                </p>
+
+                <label class="option">
+
+                    <input
+                        type="radio"
+                        name="turf"
+                        value="defer"
+                        checked
+                    >
+
+                    <div class="option-body">
+                        <div class="option-heading">
+                            <span>Defer</span>
+                            <span class="price">$0</span>
+                        </div>
+                        <p>Continue monitoring the existing lawn.</p>
+                    </div>
+
+                </label>
+
+                <label class="option">
+
+                    <input
+                        type="radio"
+                        name="turf"
+                        value="selective"
+                    >
+
+                    <div class="option-body">
+                        <div class="option-heading">
+                            <span>Selective establishment</span>
+                            <span class="price" data-price="selective"></span>
+                        </div>
+
+                        <p>
+                            Preserve established bermudagrass
+                            and reseed suitable thin or exposed
+                            areas. An economical, gradual
+                            approach to lawn improvement.
+                        </p>
+                    </div>
+
+                </label>
+
+                <label class="option">
+
+                    <input
+                        type="radio"
+                        name="turf"
+                        value="comprehensive"
+                    >
+
+                    <div class="option-body">
+                        <div class="option-heading">
+                            <span>Comprehensive reseeding</span>
+                            <span class="price" data-price="comprehensive"></span>
+                        </div>
+
+                        <p>
+                            Comprehensive preparation and
+                            reseeding of suitable lawn areas,
+                            including targeted management of
+                            competing turfgrass and improved
+                            seed-to-soil contact.
+                        </p>
+                    </div>
+
+                </label>
+
+                <div class="note">
+
+                    <strong>Recommended establishment window</strong>
+
+                    <p>
+                        May through June 2027, once soil
+                        temperatures are consistently favorable
+                        for bermudagrass germination.
+                    </p>
+
+                    <p class="small">
+                        New turf requires regular irrigation
+                        during establishment. Watering frequency
+                        can be reduced progressively as the
+                        root system develops.
+                    </p>
+
+                </div>
+
+                <div class="date-field">
+
+                    <label class="field-label" for="turf-date">
+                        Preferred reseeding date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="turf-date"
+                        min="2027-05-15"
+                        max="2027-08-15"
+                        disabled
+                    >
+
+                    <p class="small">
+                        Subject to soil temperature, weather,
+                        site preparation and scheduling confirmation.
+                    </p>
+
+                </div>
+
+                <p class="small">
+                    Final seed quantity and cultivar will be
+                    determined according to measured treatment
+                    area and recommended application rates.
+                    Compost topdressing and spot leveling are priced separately.
+                    Complete conversion may require more than
+                    one growing season.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ONGOING LAWN CARE & MONITORING
+        ====================================== -->
+
+        <section class="section" id="maintenance-phase">
+
+            <div class="eyebrow">Ongoing · Landscape Stewardship</div>
+
+            <h2>Lawn mowing & turfgrass monitoring</h2>
+
+            <span class="season">
+                Available throughout the growing season
+            </span>
+
+            <div class="photo-grid">
+
+                <figure>
+                    <img
+                        src="../img/bermuda-fescue-mixed-lawn.jpg"
+                        alt="Existing lawn requiring attentive maintenance"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Maintaining the existing lawn while
+                        encouraging desirable turfgrass.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="../img/lawn-seasonal-differences.jpg"
+                        alt="Turfgrass growth differences requiring monitoring"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Observing seasonal changes and the
+                        progress of lawn improvements.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+            <p>
+                A well-maintained lawn provides the foundation
+                for successful long-term turfgrass improvement.
+            </p>
+
+            <p>
+                We offer recurring lawn maintenance with particular
+                attention to mowing height, edging, trimming,
+                clipping management and the condition of the
+                existing turfgrass.
+            </p>
+
+            <div class="note">
+
+                <strong>Maintaining your established standards</strong>
+
+                <p>
+                    Before commencing service, we will discuss
+                    your existing maintenance practices and
+                    preferences to ensure continuity with the
+                    standard of care you have established.
+                </p>
+
+            </div>
+
+            <h3>Included with each maintenance visit</h3>
+
+            <ul>
+                <li>Mowing at an appropriate, agreed-upon height.</li>
+                <li>Careful trimming around landscape features.</li>
+                <li>Edging along established hardscape boundaries.</li>
+                <li>Cleanup of clippings from paved surfaces.</li>
+                <li>Routine observation of turfgrass condition.</li>
+                <li>Communication of notable changes or concerns.</li>
+            </ul>
+
+            <p>
+                Regular visits also provide an opportunity
+                to observe seasonal growth, visible moisture
+                stress, competing grasses and the progress
+                of the proposed warm-season lawn conversion.
+            </p>
+
+            <h3>Select your maintenance frequency</h3>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="mowing"
+                    value="defer"
+                    checked
+                >
+
+                <div class="option-body">
+                    <div class="option-heading">
+                        <span>Continue self-maintenance</span>
+                        <span class="price">$0</span>
+                    </div>
+                    <p>No recurring maintenance selected.</p>
+                </div>
+
+            </label>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="mowing"
+                    value="weekly"
+                >
+
+                <div class="option-body">
+                    <div class="option-heading">
+                        <span>Weekly lawn maintenance</span>
+                        <span class="price">$50 / visit</span>
+                    </div>
+
+                    <p>
+                        Recommended during periods of active
+                        growth to maintain a consistent appearance
+                        and avoid excessive removal of leaf tissue.
+                    </p>
+                </div>
+
+            </label>
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="mowing"
+                    value="biweekly"
+                >
+
+                <div class="option-body">
+                    <div class="option-heading">
+                        <span>Biweekly lawn maintenance</span>
+                        <span class="price">$55 / visit</span>
+                    </div>
+
+                    <p>
+                        Maintenance every other week when
+                        growth rates and lawn conditions permit.
+                    </p>
+                </div>
+
+            </label>
+
+            <h3>Clipping management</h3>
+
+            <label class="option">
+
+                <input type="checkbox" id="bagging" disabled>
+
+                <div class="option-body">
+                    <div class="option-heading">
+                        <span>Bagging & clipping removal</span>
+                        <span class="price">+$10 / visit</span>
+                    </div>
+
+                    <p>
+                        Collect and remove grass clippings
+                        rather than returning them to the lawn.
+                    </p>
+                </div>
+
+            </label>
+
+            <p class="small">
+                Unless bagging is requested, suitable grass
+                clippings will be returned to the lawn to
+                recycle nutrients and organic matter.
+            </p>
+
+            <div class="date-field">
+
+                <label class="field-label" for="mowing-date">
+                    Preferred maintenance commencement date
+                </label>
+
+                <input type="date" id="mowing-date" disabled>
+
+                <p class="small">
+                    Service frequency may be adjusted seasonally
+                    by mutual agreement according to growth,
+                    weather and your preferences.
+                </p>
+
+            </div>
+
+            <div style="margin-top: 20px;">
+
+                <label class="field-label" for="mowing-preferences">
+                    Lawn maintenance preferences (optional)
+                </label>
+
+                <textarea
+                    id="mowing-preferences"
+                    placeholder="Preferred mowing height, edging practices, areas requiring particular care, or other preferences..."
+                    disabled
+                ></textarea>
+
+            </div>
+
+            <div class="maintenance-total">
+                <span>Selected maintenance rate</span>
+                <strong id="mowing-preview">Not selected</strong>
+            </div>
+
+            <p class="small">
+                Maintenance is billed per completed visit.
+                Fertilization, weed treatments, irrigation
+                repairs, seasonal cleanups and additional
+                restoration work are not included unless
+                separately approved.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             PHASE V / CONTINUED GARDEN DEVELOPMENT
+        ====================================== -->
+
+        <section class="section" id="expansion-phase">
+
+            <div class="eyebrow">Phase V · Continued Development</div>
+
+            <h2>A garden that matures over time</h2>
+
+            <span class="season">
+                2027 and subsequent seasons
+            </span>
+
+            <!--
+            OPTIONAL MATURE GARDEN REFERENCE IMAGES
+
+            <div class="photo-grid">
+                <figure>
+                    <img
+                        src="../img/garden-reference-1.jpg"
+                        alt="Layered woodland garden"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Layered woodland-edge planting.
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img
+                        src="../img/garden-reference-2.jpg"
+                        alt="Established perennial garden"
+                        loading="lazy"
+                    >
+                    <figcaption>
+                        Established perennial ground coverage.
+                    </figcaption>
+                </figure>
+            </div>
+            -->
+
+            <p>
+                After the foundational planting has had time
+                to establish, we can evaluate its development
+                and introduce additional perennials, ground
+                covers and seasonal flowering plants.
+            </p>
+
+            <p>
+                This allows the garden to develop organically,
+                with future investments informed by actual
+                growing conditions rather than assumptions
+                made at the outset.
+            </p>
+
+            <h3>Potential future improvements</h3>
+
+            <ul>
+                <li>Additional native and adapted perennials.</li>
+                <li>Living ground covers between established plants.</li>
+                <li>Seasonal flowering and foliage interest.</li>
+                <li>Additional organic matter and protective mulch.</li>
+                <li>Expansion of the garden where appropriate.</li>
+            </ul>
+
+            <label class="option">
+
+                <input type="checkbox" id="expansion">
+
+                <div class="option-body">
+                    <div class="option-heading">
+                        <span>Plan a future garden expansion</span>
+                        <span class="price">Future estimate</span>
+                    </div>
+
+                    <p>
+                        Express interest in continued garden
+                        development. Scope and pricing will
+                        be established in a future consultation.
+                        No installation commitment is required.
+                    </p>
+                </div>
+
+            </label>
+
+            <div class="date-field">
+
+                <label class="field-label" for="expansion-date">
+                    Preferred follow-up season
+                </label>
+
+                <select id="expansion-date" disabled>
+                    <option value="Autumn 2027">Autumn 2027</option>
+                    <option value="Spring 2028">Spring 2028</option>
+                    <option value="Autumn 2028">Autumn 2028</option>
+                    <option value="To be determined">To be determined</option>
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             LIVE INVESTMENT SUMMARY
+        ====================================== -->
+
+        <section class="section" id="investment">
+
+            <div class="eyebrow">Your Selections</div>
+
+            <h2>Estimated investment</h2>
+
+            <p>
+                Select the improvements you would like to
+                undertake now or reserve for a future season.
+            </p>
+
+
+            <!-- WINTER WORK -->
+
+            <h3>Winter improvements</h3>
+
+            <div class="summary-row">
+                <span>Maple preservation</span>
+                <strong id="maple-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span id="rich-mix-label">Rich Mix soil amendment</span>
+                <strong id="rich-mix-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span id="wood-chip-label">Arborist's wood chips</span>
+                <strong id="wood-chip-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Garden soil restoration subtotal</span>
+                <strong id="garden-soil-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span><strong>Winter subtotal</strong></span>
+                <strong id="winter-total">$0</strong>
+            </div>
+
+
+            <!-- SPRING AND SUMMER WORK -->
+
+            <h3>Spring & summer improvements</h3>
+
+            <div class="summary-row">
+                <span>Foundational planting</span>
+                <strong id="planting-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span id="soil-label">Screened compost topdressing</span>
+                <strong id="soil-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span id="leveling-label">Selective spot leveling</span>
+                <strong id="leveling-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span id="turf-label">Lawn conversion · Deferred</span>
+                <strong id="turf-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span><strong>Spring & summer subtotal</strong></span>
+                <strong id="growing-season-total">$0</strong>
+            </div>
+
+
+            <!-- PROJECT TOTAL -->
+
+            <div class="total-row">
+                <span>Total selected improvements</span>
+                <strong id="grand-total" aria-live="polite">$0</strong>
+            </div>
+
+
+            <!-- DEPOSITS -->
+
+            <h3>Phased payment schedule</h3>
+
+            <div class="summary-row">
+                <span>Garden soil restoration deposit</span>
+                <strong id="winter-deposit">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Remaining winter project balance</span>
+                <strong id="winter-balance">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Estimated future horticultural deposits</span>
+                <strong id="future-deposit">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Combined estimated deposits</span>
+                <strong id="deposit-total">$0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Combined remaining project balances</span>
+                <strong id="balance-total">$0</strong>
+            </div>
+
+            <div class="note">
+
+                <strong>Pay for improvements as they progress</strong>
+
+                <p>
+                    A 55% deposit is required before procurement
+                    for each scheduled horticultural phase.
+                    Remaining balances are payable upon completion
+                    of the corresponding work.
+                </p>
+
+                <p>
+                    Future phases may be authorized now without
+                    requiring their deposits to be paid until
+                    procurement and scheduling are confirmed.
+                </p>
+
+                <p class="small">
+                    Maple pruning is billed upon completion.
+                    Recurring lawn maintenance is billed
+                    separately per completed visit.
+                </p>
+
+            </div>
+
+
+            <!-- RECURRING MAINTENANCE -->
+
+            <h3>Recurring lawn maintenance</h3>
+
+            <div class="summary-row">
+                <span id="mowing-label">No maintenance selected</span>
+                <strong id="mowing-total">$0</strong>
+            </div>
+
+            <p class="small" style="margin-top: 12px;">
+                Recurring maintenance is not included in the
+                one-time project total or horticultural deposits.
+            </p>
+
+
+            <!-- FUTURE DEVELOPMENT -->
+
+            <h3>Future garden development</h3>
+
+            <div class="summary-row">
+                <span id="expansion-label">Not requested</span>
+                <strong id="expansion-total">—</strong>
+            </div>
+
+            <p class="small" style="margin-top: 18px;">
+                Estimates are based on preliminary quantities,
+                material allowances and anticipated labor.
+                Final measurements, material availability and
+                scheduling will be confirmed before procurement.
+                Any changes to pricing or scope require approval.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             SERVICE AUTHORIZATION
+        ====================================== -->
+
+        <section class="section">
+
+            <div class="eyebrow">Service Authorization</div>
+
+            <h2>Begin your landscape improvements</h2>
+
+            <p>
+                Please select the services you would like to
+                authorize and indicate your preferred dates.
+                We will coordinate scheduling with you directly.
+            </p>
+
+            <p>
+                Preferred dates are scheduling requests rather
+                than confirmed appointments. Work will be
+                coordinated with weather, material availability
+                and appropriate horticultural conditions.
+            </p>
+
+            <div class="note">
+
+                <strong>Proceed at your own pace</strong>
+
+                <p>
+                    You may authorize winter improvements now
+                    while leaving spring and summer work unselected.
+                    Additional phases may be approved independently
+                    whenever you are ready to proceed.
+                </p>
+
+            </div>
+
+            <div class="date-field">
+
+                <label class="field-label" for="client-name">
+                    Full name
+                </label>
+
+                <input
+                    type="text"
+                    id="client-name"
+                    autocomplete="name"
+                    placeholder="Full name"
+                    required
+                >
+
+            </div>
+
+            <div class="date-field">
+
+                <label class="field-label" for="signature">
+                    Electronic signature
+                </label>
+
+                <input
+                    type="text"
+                    id="signature"
+                    placeholder="Type your full name"
+                    required
+                >
+
+            </div>
+
+            <div class="date-field">
+
+                <label class="field-label" for="signature-date">
+                    Date of authorization
+                </label>
+
+                <input type="date" id="signature-date" required>
+
+            </div>
+
+            <div class="date-field">
+
+                <label class="field-label" for="client-notes">
+                    Additional comments or scheduling preferences
+                </label>
+
+                <textarea
+                    id="client-notes"
+                    placeholder="Optional comments, questions or preferences..."
+                ></textarea>
+
+            </div>
+
+            <label class="consent">
+
+                <input type="checkbox" id="consent" required>
+
+                <span>
+                    I authorize the selected priced services and
+                    acknowledge the associated estimated pricing,
+                    phased payment schedule and scheduling conditions.
+                    I understand that unselected services are not
+                    authorized and that future garden expansion
+                    is an expression of interest only. Any changes
+                    to the agreed scope or pricing require my approval.
+                    I agree that my typed name constitutes my
+                    electronic signature.
+                </span>
+
+            </label>
+
+            <div class="buttons">
+
+                <button type="submit">
+                    Prepare & Send Authorization
+                </button>
+
+                <button
+                    type="button"
+                    class="secondary"
+                    id="copy-authorization"
+                >
+                    Copy Authorization
+                </button>
+
+                <button
+                    type="button"
+                    class="secondary"
+                    id="print-proposal"
+                >
+                    Print / Save Proposal as PDF
+                </button>
+
+            </div>
+
+            <p class="small" style="margin-top: 16px;">
+                The authorization button opens your email application
+                with your selected services and authorization details.
+                Please send the prepared email to complete submission.
+            </p>
+
+            <p id="status" role="status" aria-live="polite"></p>
+
+        </section>
+
+    </form>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <strong>Abundant Life Land & Tree LLC</strong><br>
+
+        Arboriculture · Horticulture · Land Management<br>
+
+        Edmond, Oklahoma<br>
+
+        <a href="https://abundantlife.land">
+            abundantlife.land
+        </a>
+
+        &nbsp;·&nbsp;
+
+        <a href="mailto:abundant.life.land@gmail.com">
+            abundant.life.land@gmail.com
+        </a>
+
+    </footer>
+
+</main>
+
+
+<script>
+
+    "use strict";
+
+
+    /* =========================================
+       INTERNAL ESTIMATING CONFIGURATION
+    ========================================= */
+
+    const CONFIG = {
+
+        recipient: "abundant.life.land@gmail.com",
+
+        client: "John Loke",
+
+        address: "216 Stonebrook Way, Edmond, OK 73003",
+
+        proposalURL:
+            "https://abundantlife.land/consultations/202612021930.html",
+
+        horticulturalDeposit: 0.55,
+
+        arboriculture: {
+            hourlyRate: 70,
+            mapleManHours: 2
+        },
+
+        garden: {
+            estimatedArea: 400,
+            richMixPerLoad: 300,
+            woodChipsPerLoad: 300,
+            maxLoadsPerMaterial: 3,
+            foundationalPlanting: 950,
+            estimatedPlantCount: 12
+        },
+
+        turf: {
+            estimatedArea: 8000,
+            compostPerLoad: 300,
+            levelingPerLoad: 600,
+            levelingYardsPerLoad: 0.75,
+            levelingReferenceDepth: 0.25,
+            maxLevelingLoads: 4,
+            defaultCompostLoads: 0,
+            maxCompostLoads: 6,
+            selectiveReseeding: 500,
+            comprehensiveMaterials: 150,
+            comprehensiveManHours: 10,
+            hourlyRate: 70
+        },
+
+        mowing: {
+            weekly: 50,
+            biweekly: 55,
+            bagging: 10
+        }
+
+    };
+
+
+    /* =========================================
+       DERIVED SERVICE PRICES
+    ========================================= */
+
+    const PRICES = {
+
+        maple:
+            CONFIG.arboriculture.hourlyRate *
+            CONFIG.arboriculture.mapleManHours,
+
+        planting:
+            CONFIG.garden.foundationalPlanting,
+
+        selective:
+            CONFIG.turf.selectiveReseeding,
+
+        comprehensive:
+            CONFIG.turf.comprehensiveMaterials +
+            CONFIG.turf.comprehensiveManHours *
+            CONFIG.turf.hourlyRate
+
+    };
+
+
+    const TURF_OPTIONS = {
+
+        defer: {
+            label: "Deferred",
+            price: 0
+        },
+
+        selective: {
+            label: "Selective establishment",
+            price: PRICES.selective
+        },
+
+        comprehensive: {
+            label: "Comprehensive reseeding",
+            price: PRICES.comprehensive
+        }
+
+    };
+
+
+    const MOWING_OPTIONS = {
+
+        defer: {
+            label: "No maintenance selected",
+            price: 0
+        },
+
+        weekly: {
+            label: "Weekly lawn maintenance",
+            price: CONFIG.mowing.weekly
+        },
+
+        biweekly: {
+            label: "Biweekly lawn maintenance",
+            price: CONFIG.mowing.biweekly
+        }
+
+    };
+
+
+    /* =========================================
+       GENERAL UTILITIES
+    ========================================= */
+
+    const $ = id => document.getElementById(id);
+
+    const form = $("proposal-form");
+
+    const currency = new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency: "USD",
+        minimumFractionDigits: 0,
+        maximumFractionDigits: 2
+    });
+
+
+    function money(amount) {
+        return currency.format(amount);
+    }
+
+
+    function roundMoney(amount) {
+        return Math.round((amount + Number.EPSILON) * 100) / 100;
+    }
+
+
+    function setText(id, value) {
+        $(id).textContent = value;
+    }
+
+
+    function setMoney(id, amount) {
+        setText(id, money(amount));
+    }
+
+
+    function selectedRadio(name) {
+        return form.querySelector(
+            `input[name="${name}"]:checked`
+        ).value;
+    }
+
+
+    function localToday() {
+
+        const date = new Date();
+
+        const year = date.getFullYear();
+
+        const month = String(
+            date.getMonth() + 1
+        ).padStart(2, "0");
+
+        const day = String(
+            date.getDate()
+        ).padStart(2, "0");
+
+        return `${year}-${month}-${day}`;
+
+    }
+
+
+    function formatDate(value) {
+
+        if (!value) return "To be confirmed";
+
+        return new Date(
+            `${value}T12:00:00`
+        ).toLocaleDateString("en-US", {
+            month: "long",
+            day: "numeric",
+            year: "numeric"
+        });
+
+    }
+
+
+    function configureDate(id, active) {
+
+        const field = $(id);
+
+        field.disabled = !active;
+        field.required = active;
+
+    }
+
+
+    function readQuantity(id, maximum) {
+
+        const value = Number($(id).value);
+
+        if (!Number.isFinite(value)) return 0;
+
+        return Math.max(
+            0,
+            Math.min(maximum, Math.floor(value))
+        );
+
+    }
+
+
+    function materialDepth(loads, area) {
+
+        // 1 cubic yard = 27 cubic feet.
+        // Multiply depth in feet by 12 to obtain inches.
+
+        return loads * (5 / 3) * 27 * 12 / area;
+
+    }
+
+
+    function formatDepth(depth) {
+
+        if (!depth) return "—";
+
+        return `${depth.toFixed(2)} in`;
+
+    }
+
+
+    function materialLabel(name, quantity) {
+
+        return quantity > 0
+            ? `${name} · ${quantity} load(s)`
+            : name;
+
+    }
+
+
+    /* =========================================
+       INITIALIZE STATIC PRICES
+    ========================================= */
+
+    document.querySelectorAll("[data-price]").forEach(element => {
+
+        const key = element.dataset.price;
+
+        if (Object.prototype.hasOwnProperty.call(PRICES, key)) {
+            element.textContent = money(PRICES[key]);
+        }
+
+    });
+
+
+    $("compost-loads").value =
+        CONFIG.turf.defaultCompostLoads;
+
+
+
+
+    const today = localToday();
+
+    [
+        "maple-date",
+        "garden-soil-date",
+        "planting-date",
+        "soil-date",
+        "leveling-date",
+        "turf-date",
+        "mowing-date"
+    ].forEach(id => {
+
+        const field = $(id);
+
+        if (!field.min || field.min < today) {
+            field.min = today;
+        }
+
+    });
+
+
+    $("signature-date").value = today;
+    $("signature-date").max = today;
+
+
+    /* =========================================
+       CENTRAL SELECTION STATE
+    ========================================= */
+
+    function getSelections() {
+
+        // MAPLE
+
+        const mapleSelected = $("maple").checked;
+
+        const maplePrice = mapleSelected
+            ? PRICES.maple
+            : 0;
+
+
+        // GARDEN SOIL RESTORATION
+
+        const richMixLoads = readQuantity(
+            "rich-mix-loads",
+            CONFIG.garden.maxLoadsPerMaterial
+        );
+
+        const woodChipLoads = readQuantity(
+            "wood-chip-loads",
+            CONFIG.garden.maxLoadsPerMaterial
+        );
+
+        const richMixPrice =
+            richMixLoads * CONFIG.garden.richMixPerLoad;
+
+        const woodChipPrice =
+            woodChipLoads * CONFIG.garden.woodChipsPerLoad;
+
+        const gardenLoads =
+            richMixLoads + woodChipLoads;
+
+        const gardenSoilSelected =
+            gardenLoads > 0;
+
+        const gardenSoilPrice =
+            richMixPrice + woodChipPrice;
+
+        const richMixDepth = materialDepth(
+            richMixLoads,
+            CONFIG.garden.estimatedArea
+        );
+
+        const woodChipDepth = materialDepth(
+            woodChipLoads,
+            CONFIG.garden.estimatedArea
+        );
+
+        const gardenDepth =
+            richMixDepth + woodChipDepth;
+
+
+        // FOUNDATIONAL PLANTING
+
+        const plantingSelected = $("planting").checked;
+
+        const plantingPrice = plantingSelected
+            ? PRICES.planting
+            : 0;
+
+
+        // LAWN TOPDRESSING
+
+        const compostLoads = readQuantity(
+            "compost-loads",
+            CONFIG.turf.maxCompostLoads
+        );
+
+        const compostSelected = compostLoads > 0;
+
+        const compostPrice =
+            compostLoads * CONFIG.turf.compostPerLoad;
+
+
+        // ELECTIVE SPOT LEVELING
+
+        const levelingLoads = readQuantity(
+            "leveling-loads", CONFIG.turf.maxLevelingLoads
+        );
+        const levelingSelected = levelingLoads > 0;
+        const levelingPrice = levelingLoads * CONFIG.turf.levelingPerLoad;
+        const levelingCoverage = levelingLoads * CONFIG.turf.levelingYardsPerLoad
+            * 324 / CONFIG.turf.levelingReferenceDepth;
+        const levelingDeposit = roundMoney(
+            levelingPrice * CONFIG.horticulturalDeposit
+        );
+
+        // TURF ESTABLISHMENT
+
+        const turfSelection = selectedRadio("turf");
+
+        const turfSelected = turfSelection !== "defer";
+
+        const turfOption = TURF_OPTIONS[turfSelection];
+
+        const turfPrice = turfOption.price;
+
+
+        // PROJECT TOTALS
+
+        const winterTotal =
+            maplePrice + gardenSoilPrice;
+
+        const growingSeasonTotal =
+            plantingPrice + compostPrice + levelingPrice + turfPrice;
+
+        const grandTotal =
+            winterTotal + growingSeasonTotal;
+
+
+        // PHASED DEPOSITS
+
+        const gardenDeposit = roundMoney(
+            gardenSoilPrice * CONFIG.horticulturalDeposit
+        );
+
+        const plantingDeposit = roundMoney(
+            plantingPrice * CONFIG.horticulturalDeposit
+        );
+
+        const compostDeposit = roundMoney(
+            compostPrice * CONFIG.horticulturalDeposit
+        );
+
+        const turfDeposit = roundMoney(
+            turfPrice * CONFIG.horticulturalDeposit
+        );
+
+        const futureDeposit =
+            plantingDeposit +
+            compostDeposit +
+            levelingDeposit +
+            turfDeposit;
+
+        const totalDeposit =
+            gardenDeposit + futureDeposit;
+
+        const winterBalance = roundMoney(
+            winterTotal - gardenDeposit
+        );
+
+        const remainingBalance = roundMoney(
+            grandTotal - totalDeposit
+        );
+
+
+        // RECURRING LAWN MAINTENANCE
+
+        const mowingSelection = selectedRadio("mowing");
+
+        const mowingSelected =
+            mowingSelection !== "defer";
+
+        const mowingOption =
+            MOWING_OPTIONS[mowingSelection];
+
+        const baggingSelected =
+            mowingSelected && $("bagging").checked;
+
+        const mowingPrice =
+            mowingOption.price +
+            (baggingSelected ? CONFIG.mowing.bagging : 0);
+
+
+        // FUTURE GARDEN DEVELOPMENT
+
+        const expansionSelected = $("expansion").checked;
+
+        const expansionSeason = expansionSelected
+            ? $("expansion-date").value
+            : "";
+
+
+        return {
+
+            mapleSelected,
+            maplePrice,
+
+            richMixLoads,
+            richMixPrice,
+            richMixDepth,
+
+            woodChipLoads,
+            woodChipPrice,
+            woodChipDepth,
+
+            gardenLoads,
+            gardenDepth,
+            gardenSoilSelected,
+            gardenSoilPrice,
+
+            plantingSelected,
+            plantingPrice,
+
+            compostSelected,
+            compostLoads,
+            compostPrice,
+            levelingLoads,
+            levelingSelected,
+            levelingPrice,
+            levelingCoverage,
+            levelingDeposit,
+
+            turfSelection,
+            turfSelected,
+            turfOption,
+            turfPrice,
+
+            winterTotal,
+            growingSeasonTotal,
+            grandTotal,
+
+            gardenDeposit,
+            plantingDeposit,
+            compostDeposit,
+            turfDeposit,
+            futureDeposit,
+            totalDeposit,
+            winterBalance,
+            remainingBalance,
+
+            mowingSelection,
+            mowingSelected,
+            mowingOption,
+            baggingSelected,
+            mowingPrice,
+
+            expansionSelected,
+            expansionSeason
+
+        };
+
+    }
+
+
+    /* =========================================
+       LIVE SUMMARY & CONTROL STATES
+    ========================================= */
+
+    function updateSummary() {
+
+        const s = getSelections();
+
+
+        // ENABLE ASSOCIATED SCHEDULING FIELDS
+
+        configureDate("maple-date", s.mapleSelected);
+
+        configureDate(
+            "garden-soil-date",
+            s.gardenSoilSelected
+        );
+
+        configureDate("planting-date", s.plantingSelected);
+
+        configureDate("soil-date", s.compostSelected);
+        configureDate("leveling-date", s.levelingSelected);
+
+        configureDate("turf-date", s.turfSelected);
+
+        configureDate("mowing-date", s.mowingSelected);
+
+
+        // MOWING OPTIONS
+
+        $("bagging").disabled = !s.mowingSelected;
+
+        $("mowing-preferences").disabled = !s.mowingSelected;
+
+        if (!s.mowingSelected) {
+            $("bagging").checked = false;
+        }
+
+
+        // FUTURE GARDEN DEVELOPMENT
+
+        $("expansion-date").disabled = !s.expansionSelected;
+
+
+        // GARDEN MATERIAL HIGHLIGHTING
+
+        $("rich-mix-option").classList.toggle(
+            "active",
+            s.richMixLoads > 0
+        );
+
+        $("wood-chips-option").classList.toggle(
+            "active",
+            s.woodChipLoads > 0
+        );
+
+
+        // GARDEN MATERIAL PREVIEWS
+
+        setMoney("rich-mix-preview", s.richMixPrice);
+
+        setMoney("wood-chip-preview", s.woodChipPrice);
+
+        setText(
+            "rich-mix-depth",
+            formatDepth(s.richMixDepth)
+        );
+
+        setText(
+            "wood-chip-depth",
+            formatDepth(s.woodChipDepth)
+        );
+
+        setText(
+            "garden-load-total",
+            `${s.gardenLoads} load(s)`
+        );
+
+        setText(
+            "garden-depth-total",
+            `${s.gardenDepth.toFixed(2)} in`
+        );
+
+        setMoney("garden-preview", s.gardenSoilPrice);
+
+
+        // LAWN TOPDRESSING PREVIEW
+
+        setMoney("compost-preview", s.compostPrice);
+        setText("compost-depth", formatDepth(materialDepth(s.compostLoads, CONFIG.turf.estimatedArea)));
+
+
+        setMoney("leveling-preview", s.levelingPrice);
+        setText("leveling-coverage", s.levelingSelected
+            ? `${Math.round(s.levelingCoverage).toLocaleString("en-US")} ft²` : "—");
+        $("leveling-option").classList.toggle("active", s.levelingSelected);
+        setText("leveling-label", materialLabel("Selective spot leveling", s.levelingLoads));
+        setMoney("leveling-total", s.levelingPrice);
+
+        // WINTER SUMMARY
+
+        setMoney("maple-total", s.maplePrice);
+
+        setText(
+            "rich-mix-label",
+            materialLabel(
+                "Rich Mix soil amendment",
+                s.richMixLoads
+            )
+        );
+
+        setMoney("rich-mix-total", s.richMixPrice);
+
+        setText(
+            "wood-chip-label",
+            materialLabel(
+                "Arborist's wood chips",
+                s.woodChipLoads
+            )
+        );
+
+        setMoney("wood-chip-total", s.woodChipPrice);
+
+        setMoney("garden-soil-total", s.gardenSoilPrice);
+
+        setMoney("winter-total", s.winterTotal);
+
+
+        // SPRING & SUMMER SUMMARY
+
+        setMoney("planting-total", s.plantingPrice);
+
+        setText(
+            "soil-label",
+            materialLabel(
+                "Screened compost topdressing",
+                s.compostLoads
+            )
+        );
+
+        setMoney("soil-total", s.compostPrice);
+
+        setText(
+            "turf-label",
+            `Lawn conversion · ${s.turfOption.label}`
+        );
+
+        setMoney("turf-total", s.turfPrice);
+
+        setMoney(
+            "growing-season-total",
+            s.growingSeasonTotal
+        );
+
+
+        // TOTALS & PAYMENT SCHEDULE
+
+        setMoney("grand-total", s.grandTotal);
+
+        setMoney("winter-deposit", s.gardenDeposit);
+
+        setMoney("winter-balance", s.winterBalance);
+
+        setMoney("future-deposit", s.futureDeposit);
+
+        setMoney("deposit-total", s.totalDeposit);
+
+        setMoney("balance-total", s.remainingBalance);
+
+
+        // RECURRING MAINTENANCE
+
+        const mowingLabel =
+            s.mowingOption.label +
+            (s.baggingSelected ? " + bagging" : "");
+
+        setText("mowing-label", mowingLabel);
+
+        setText(
+            "mowing-preview",
+            s.mowingSelected
+                ? `${money(s.mowingPrice)} / visit`
+                : "Not selected"
+        );
+
+        setText(
+            "mowing-total",
+            s.mowingSelected
+                ? `${money(s.mowingPrice)} / visit`
+                : "$0"
+        );
+
+
+        // FUTURE GARDEN DEVELOPMENT
+
+        setText(
+            "expansion-label",
+            s.expansionSelected
+                ? `Follow-up · ${s.expansionSeason}`
+                : "Not requested"
+        );
+
+        setText(
+            "expansion-total",
+            s.expansionSelected
+                ? "Future estimate"
+                : "—"
+        );
+
+    }
+
+
+    /* =========================================
+       AUTHORIZATION VALIDATION
+    ========================================= */
+
+    function showStatus(message, error = false) {
+
+        const status = $("status");
+
+        status.textContent = message;
+
+        status.style.color = error
+            ? "#9b302c"
+            : "var(--forest)";
+
+    }
+
+
+    function validateAuthorization() {
+
+        updateSummary();
+
+        const s = getSelections();
+
+        const anySelected =
+            s.mapleSelected ||
+            s.gardenSoilSelected ||
+            s.plantingSelected ||
+            s.compostSelected ||
+            s.levelingSelected ||
+            s.turfSelected ||
+            s.mowingSelected ||
+            s.expansionSelected;
+
+
+        if (!anySelected) {
+
+            showStatus(
+                "Please select at least one service or future consultation.",
+                true
+            );
+
+            $("maple-phase").scrollIntoView({
+                behavior: "smooth"
+            });
+
+            return false;
+
+        }
+
+
+        if (!form.reportValidity()) {
+
+            showStatus(
+                "Please complete the required scheduling and authorization fields.",
+                true
+            );
+
+            return false;
+
+        }
+
+
+        if (
+            !$("client-name").value.trim() ||
+            !$("signature").value.trim()
+        ) {
+
+            showStatus(
+                "Please provide your full name and electronic signature.",
+                true
+            );
+
+            return false;
+
+        }
+
+
+        if (
+            s.gardenSoilSelected &&
+            s.plantingSelected &&
+            $("garden-soil-date").value >
+            $("planting-date").value
+        ) {
+
+            showStatus(
+                "Please schedule garden soil restoration on or before foundational planting.",
+                true
+            );
+
+            $("garden-soil-date").focus();
+
+            return false;
+
+        }
+
+
+        if (
+            s.compostSelected &&
+            s.turfSelected &&
+            $("soil-date").value >
+            $("turf-date").value
+        ) {
+
+            showStatus(
+                "Please coordinate the selected topdressing date with seedbed preparation, on or before reseeding.",
+                true
+            );
+
+            $("soil-date").focus();
+
+            return false;
+
+        }
+
+
+        if (s.levelingSelected && s.turfSelected &&
+            $("leveling-date").value > $("turf-date").value) {
+            showStatus("Please schedule spot leveling on or before reseeding.", true);
+            $("leveling-date").focus();
+            return false;
+        }
+
+        if (!$("consent").checked) {
+
+            showStatus(
+                "Please acknowledge the authorization terms.",
+                true
+            );
+
+            return false;
+
+        }
+
+
+        return true;
+
+    }
+
+
+    /* =========================================
+       BUILD AUTHORIZATION DOCUMENT
+    ========================================= */
+
+    function buildAuthorization() {
+
+        const s = getSelections();
+
+        const lines = [];
+
+        const add = (...items) => lines.push(...items);
+
+
+        add(
+            "ABUNDANT LIFE LAND & TREE LLC",
+            "Landscape Stewardship & Restoration",
+            "SERVICE AUTHORIZATION",
+            "",
+            `Client: ${CONFIG.client}`,
+            `Property: ${CONFIG.address}`,
+            `Proposal: ${CONFIG.proposalURL}`,
+            ""
+        );
+
+
+        // WINTER IMPROVEMENTS
+
+        add("WINTER IMPROVEMENTS", "--------------------");
+
+
+        if (s.mapleSelected) {
+
+            add(
+                "Maple preservation / restorative pruning",
+                `Labor allowance: ${CONFIG.arboriculture.mapleManHours} man-hours`,
+                `Estimated price: ${money(s.maplePrice)}`,
+                `Preferred date: ${formatDate($("maple-date").value)}`,
+                "Payment: Upon completion; actual time billed up to allowance.",
+                ""
+            );
+
+        }
+
+
+        if (s.gardenSoilSelected) {
+
+            add("Garden soil restoration");
+
+
+            if (s.richMixLoads > 0) {
+
+                add(
+                    `Rich Mix: ${s.richMixLoads} truckload(s)`,
+                    `Installed unit price: ${money(CONFIG.garden.richMixPerLoad)} / truckload`,
+                    `Rich Mix subtotal: ${money(s.richMixPrice)}`
+                );
+
+            }
+
+
+            if (s.woodChipLoads > 0) {
+
+                add(
+                    `Arborist's wood chips: ${s.woodChipLoads} truckload(s)`,
+                    `Installed unit price: ${money(CONFIG.garden.woodChipsPerLoad)} / truckload`,
+                    `Wood chip subtotal: ${money(s.woodChipPrice)}`
+                );
+
+            }
+
+
+            add(
+                `Combined material quantity: ${s.gardenLoads} load(s)`,
+                `Estimated nominal volume: ${(s.gardenLoads * 5 / 3).toFixed(2)} yd³`,
+                `Estimated combined depth: ${s.gardenDepth.toFixed(2)} in`,
+                "Actual volume subject to safe payload and site conditions.",
+                `Garden restoration subtotal: ${money(s.gardenSoilPrice)}`,
+                `Preferred date: ${formatDate($("garden-soil-date").value)}`,
+                `Deposit: ${money(s.gardenDeposit)}`,
+                `Garden balance: ${money(s.gardenSoilPrice - s.gardenDeposit)}`,
+                ""
+            );
+
+        }
+
+
+        if (!s.mapleSelected && !s.gardenSoilSelected) {
+            add("No winter improvements selected.", "");
+        }
+
+
+        add(
+            `Winter subtotal: ${money(s.winterTotal)}`,
+            `Winter deposit: ${money(s.gardenDeposit)}`,
+            `Remaining winter balance: ${money(s.winterBalance)}`,
+            ""
+        );
+
+
+        // SPRING & SUMMER IMPROVEMENTS
+
+        add(
+            "SPRING & SUMMER IMPROVEMENTS",
+            "----------------------------"
+        );
+
+
+        if (s.plantingSelected) {
+
+            add(
+                "Foundational garden planting",
+                `Estimated plant count: ${CONFIG.garden.estimatedPlantCount}`,
+                `Estimated price: ${money(s.plantingPrice)}`,
+                `Preferred date: ${formatDate($("planting-date").value)}`,
+                `Deposit: ${money(s.plantingDeposit)}`,
+                `Balance: ${money(s.plantingPrice - s.plantingDeposit)}`,
+                ""
+            );
+
+        }
+
+
+        if (s.compostSelected) {
+
+            add(
+                "Screened compost topdressing",
+                `Material quantity: ${s.compostLoads} truckload(s)`,
+                `Estimated nominal volume: ${(s.compostLoads * 5 / 3).toFixed(2)} yd³`,
+                `Estimated average depth: ${materialDepth(s.compostLoads, CONFIG.turf.estimatedArea).toFixed(2)} in`,
+                `Installed unit price: ${money(CONFIG.turf.compostPerLoad)} / truckload`,
+                `Estimated price: ${money(s.compostPrice)}`,
+                `Preferred date: ${formatDate($("soil-date").value)}`,
+                `Deposit: ${money(s.compostDeposit)}`,
+                `Balance: ${money(s.compostPrice - s.compostDeposit)}`,
+                ""
+            );
+
+        }
+
+
+        if (s.levelingSelected) {
+            add(
+                "Selective spot leveling",
+                `Material quantity: ${s.levelingLoads} truckload(s)`,
+                `Approximate coverage at ¼ inch: ${Math.round(s.levelingCoverage)} ft²`,
+                `Installed unit price: ${money(CONFIG.turf.levelingPerLoad)} / truckload`,
+                `Estimated price: ${money(s.levelingPrice)}`,
+                `Preferred date: ${formatDate($("leveling-date").value)}`,
+                `Deposit: ${money(s.levelingDeposit)}`,
+                `Balance: ${money(s.levelingPrice - s.levelingDeposit)}`,
+                ""
+            );
+        }
+
+        if (s.turfSelected) {
+
+            add(
+                `Turfgrass conversion: ${s.turfOption.label}`,
+                `Estimated price: ${money(s.turfPrice)}`,
+                `Preferred date: ${formatDate($("turf-date").value)}`,
+                `Deposit: ${money(s.turfDeposit)}`,
+                `Balance: ${money(s.turfPrice - s.turfDeposit)}`,
+                ""
+            );
+
+        }
+
+
+        if (
+            !s.plantingSelected &&
+            !s.compostSelected &&
+            !s.levelingSelected &&
+            !s.turfSelected
+        ) {
+
+            add(
+                "No spring or summer improvements selected.",
+                ""
+            );
+
+        }
+
+
+        add(
+            `Spring & summer subtotal: ${money(s.growingSeasonTotal)}`,
+            `Future horticultural deposits: ${money(s.futureDeposit)}`,
+            ""
+        );
+
+
+        // PROJECT PAYMENT SUMMARY
+
+        add(
+            "PROJECT PAYMENT SUMMARY",
+            "-----------------------",
+            `Total selected one-time improvements: ${money(s.grandTotal)}`,
+            `Combined estimated deposits: ${money(s.totalDeposit)}`,
+            `Combined remaining balances: ${money(s.remainingBalance)}`,
+            "",
+            "Horticultural deposits are payable before procurement for each scheduled phase.",
+            "Future deposits are not required until the corresponding phase is confirmed.",
+            "Maple pruning is billed upon completion.",
+            ""
+        );
+
+
+        // RECURRING LAWN MAINTENANCE
+
+        add(
+            "RECURRING LAWN MAINTENANCE",
+            "--------------------------"
+        );
+
+
+        if (s.mowingSelected) {
+
+            add(
+                `Frequency: ${s.mowingOption.label}`,
+                `Base rate: ${money(s.mowingOption.price)} / visit`,
+                `Bagging: ${s.baggingSelected ? "Included (+$10 / visit)" : "Not requested"}`,
+                `Total maintenance rate: ${money(s.mowingPrice)} / visit`,
+                `Preferred commencement: ${formatDate($("mowing-date").value)}`,
+                "Maintenance is billed separately per completed visit."
+            );
+
+
+            const preferences =
+                $("mowing-preferences").value.trim();
+
+
+            if (preferences) {
+                add(`Maintenance preferences: ${preferences}`);
+            }
+
+        } else {
+
+            add("No recurring maintenance selected.");
+
+        }
+
+
+        add("");
+
+
+        // FUTURE GARDEN DEVELOPMENT
+
+        add(
+            "FUTURE GARDEN DEVELOPMENT",
+            "-------------------------"
+        );
+
+
+        if (s.expansionSelected) {
+
+            add(
+                "Future consultation requested.",
+                `Preferred follow-up: ${s.expansionSeason}`,
+                "Scope and pricing to be determined separately.",
+                "No installation commitment."
+            );
+
+        } else {
+
+            add("No future garden consultation requested.");
+
+        }
+
+
+        add("");
+
+
+        // CLIENT COMMENTS
+
+        const comments = $("client-notes").value.trim();
+
+
+        if (comments) {
+
+            add(
+                "ADDITIONAL COMMENTS",
+                "-------------------",
+                comments,
+                ""
+            );
+
+        }
+
+
+        // AUTHORIZATION
+
+        add(
+            "AUTHORIZATION",
+            "-------------",
+            "I authorize the selected priced services and acknowledge the associated estimated pricing, phased payment schedule and scheduling conditions.",
+            "",
+            "I understand that unselected services are not authorized and that future garden expansion is an expression of interest only.",
+            "",
+            "Any changes to the agreed scope or pricing require my approval. Preferred service dates remain subject to scheduling confirmation.",
+            "",
+            "I agree that my typed name constitutes my electronic signature.",
+            "",
+            `Authorized by: ${$("client-name").value.trim()}`,
+            `Electronic signature: ${$("signature").value.trim()}`,
+            `Authorization date: ${formatDate($("signature-date").value)}`,
+            "",
+            `Prepared electronically: ${new Date().toLocaleString("en-US")}`
+        );
+
+
+        return lines.join("\n");
+
+    }
+
+
+    /* =========================================
+       EMAIL AUTHORIZATION
+    ========================================= */
+
+    form.addEventListener("submit", event => {
+
+        event.preventDefault();
+
+
+        if (!validateAuthorization()) return;
+
+
+        const subject =
+            `Landscape Service Authorization — ${CONFIG.client}`;
+
+        const body = buildAuthorization();
+
+
+        const mailto =
+            `mailto:${CONFIG.recipient}` +
+            `?subject=${encodeURIComponent(subject)}` +
+            `&body=${encodeURIComponent(body)}`;
+
+
+        window.location.href = mailto;
+
+
+        showStatus(
+            "Your authorization has been prepared. Please send the email from your email application to complete submission."
+        );
+
+    });
+
+
+    /* =========================================
+       COPY AUTHORIZATION
+    ========================================= */
+
+    $("copy-authorization").addEventListener("click", async () => {
+
+        if (!validateAuthorization()) return;
+
+        const authorization = buildAuthorization();
+
+
+        try {
+
+            await navigator.clipboard.writeText(authorization);
+
+            showStatus(
+                "Authorization copied. You may paste it into an email and send it to " +
+                CONFIG.recipient + "."
+            );
+
+        } catch (error) {
+
+            const temporary = document.createElement("textarea");
+
+            temporary.value = authorization;
+
+            temporary.style.position = "fixed";
+
+            temporary.style.opacity = "0";
+
+            document.body.appendChild(temporary);
+
+            temporary.select();
+
+
+            let copied = false;
+
+
+            try {
+
+                copied = document.execCommand("copy");
+
+            } catch (fallbackError) {
+
+                copied = false;
+
+            }
+
+
+            temporary.remove();
+
+
+            if (copied) {
+
+                showStatus(
+                    "Authorization copied. Please paste it into your email application."
+                );
+
+            } else {
+
+                showStatus(
+                    "Automatic copying was unavailable. Please use the email authorization button instead.",
+                    true
+                );
+
+            }
+
+        }
+
+    });
+
+
+    /* =========================================
+       PRINT / SAVE PDF
+    ========================================= */
+
+    $("print-proposal").addEventListener("click", () => {
+
+        updateSummary();
+
+        window.print();
+
+    });
+
+
+    /* =========================================
+       LIVE FORM EVENT LISTENERS
+    ========================================= */
+
+    form.addEventListener("input", event => {
+        if (!["consent", "signature", "client-name", "signature-date"].includes(event.target.id)) $("consent").checked = false;
+        updateSummary();
+    });
+
+    form.addEventListener("change", updateSummary);
+
+
+
+
+    /* =========================================
+       INITIAL RENDER
+    ========================================= */
+
+    updateSummary();
+
+</script>
+
+</body>
+</html>
